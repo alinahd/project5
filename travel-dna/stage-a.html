@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-mode="discovery" data-direction="open-water">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Travel DNA · Workstream 2 · Stage A · Interaction design</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!-- Open Water + sans headings: serif-headings.css is deliberately NOT loaded -->
+<link rel="stylesheet" href="../styles/tokens.css"><link rel="stylesheet" href="../styles/base.css"><link rel="stylesheet" href="../styles/layout.css">
+<link rel="stylesheet" href="../styles/components.css"><link rel="stylesheet" href="../styles/graphics.css"><link rel="stylesheet" href="../styles/themes/open-water.css">
+<link rel="stylesheet" href="../design-system/board.css">
+<style>
+.w{max-width:1100px;margin:0 auto;padding:0 var(--space-5)}
+section.s{padding:var(--space-8) 0;border-top:1px solid var(--border-subtle)}
+.k{font-size:var(--fs-meta);letter-spacing:.08em;text-transform:uppercase;color:var(--text-secondary);margin-bottom:var(--space-3)}
+h1,h2{font-family:var(--font-heading);font-weight:var(--fw-display,600);letter-spacing:-.02em;margin:0 0 var(--space-4)}
+h1{font-size:var(--fs-hero)}h2{font-size:var(--fs-h2)}h3{margin:var(--space-5) 0 var(--space-2);font-size:var(--fs-h3)}
+.lede{max-width:62ch;color:var(--text-secondary);font-size:1.125rem}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:var(--space-3);margin-top:var(--space-5)}
+.beat{background:var(--surface-raised);border:1px solid var(--border-subtle);border-radius:var(--radius-md);padding:var(--space-4)}
+.beat b{display:block;font-size:var(--fs-meta);letter-spacing:.06em;text-transform:uppercase;color:var(--context-fg)}
+.beat h4{margin:var(--space-2) 0;font-size:1.05rem}.beat p{margin:0 0 var(--space-2);font-size:.9rem;color:var(--text-secondary)}
+.beat .out{font-size:.8rem;border-top:1px dashed var(--border-subtle);padding-top:var(--space-2);color:var(--text-primary)}
+.tbl{width:100%;border-collapse:collapse;font-size:.9rem;margin-top:var(--space-4)}.tbl th,.tbl td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--border-subtle);vertical-align:top}.tbl th{font-size:var(--fs-meta);text-transform:uppercase;letter-spacing:.06em;color:var(--text-secondary)}
+.tree{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--space-3);margin-top:var(--space-4)}
+@media(max-width:800px){.tree{grid-template-columns:repeat(2,1fr)}}
+.tile{aspect-ratio:4/3;border-radius:var(--radius-md);position:relative;overflow:hidden;border:0;color:#fff;text-align:left;cursor:pointer;padding:0;font:inherit}
+.tile.tall{aspect-ratio:3/4}.tile .ph{position:absolute;inset:0}.tile::after{content:'';position:absolute;inset:0;background:var(--scrim-bottom)}
+.tile span{position:absolute;left:12px;bottom:10px;z-index:1;font-weight:600}
+.tile[aria-pressed=true]{outline:3px solid var(--c-green);outline-offset:2px}.tile.no{opacity:.35}
+.row{display:flex;flex-wrap:wrap;gap:var(--space-2);margin:var(--space-3) 0}
+.log{font:.8rem/1.5 ui-monospace,Menlo,monospace;background:var(--surface-sunken);border-radius:var(--radius-md);padding:var(--space-4);white-space:pre-wrap;min-height:6em}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-5)}@media(max-width:800px){.two{grid-template-columns:1fr}}
+.sim{display:inline-block;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--border-strong);border-radius:4px;padding:1px 6px;margin-left:6px}
+pre.code{background:var(--surface-sunken);padding:var(--space-4);border-radius:var(--radius-md);overflow:auto;font-size:.78rem;line-height:1.5}
+textarea{width:100%;min-height:90px;padding:12px;border:1px solid var(--border-control);border-radius:var(--radius-md);font:inherit;background:var(--surface-raised);color:var(--text-primary)}
+.dna{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:70px;gap:8px;margin-top:var(--space-4)}.dna>div{border-radius:var(--radius-md);position:relative;overflow:hidden;color:#fff;font-size:.8rem;padding:8px;display:flex;align-items:flex-end;font-weight:600}
+.dna .ph{position:absolute;inset:0}.dna>div>*:not(.ph){position:relative}
+#chips .chip{height:auto;min-height:36px;white-space:normal;padding:8px 12px;line-height:1.3}
+.tbl{display:block;overflow-x:auto}
+.tile[data-back]{aspect-ratio:auto;min-height:80px;background:var(--surface-brand)}.tile[data-back]::after{display:none}
+body{overflow-x:hidden}
+@media(max-width:640px){.dna{grid-template-columns:repeat(2,1fr)}.dna>div{grid-column:span 1!important;grid-row:span 2!important}.dna>div:first-child{grid-column:span 2!important;grid-row:span 3!important}.dna>div:last-child{grid-column:span 2!important;grid-row:span 1!important}}
+</style></head>
+<body>
+<div class="w" style="padding-top:var(--space-7)">
+  <div class="k">Workstream 2 · Stage A · Interaction design and onboarding structure · Open Water, sans headings</div>
+  <h1>Travel DNA is shaped,<br>not filled in.</h1>
+  <p class="lede">This stage defines the flow, the interaction types, how the adaptive selections branch, and exactly what each interaction writes to the profile. Nothing here is the final visual build (Stage B). The interactive parts below are working sketches so you can feel the logic. Photo tiles are placeholders.</p>
+</div>
+
+<section class="s"><div class="w">
+<div class="k">01 · Principles</div><h2>Seven rules the interactions follow</h2>
+<table class="tbl"><tr><th>Rule</th><th>What it means in the interface</th></tr>
+<tr><td><b>Signals, not answers</b></td><td>Every tap writes a weighted <i>signal</i> with a source and a timestamp. Signals accumulate into inferred strengths. Nothing is a permanent fact until the user confirms it.</td></tr>
+<tr><td><b>No fixed path</b></td><td>The next set of images and questions is chosen from the current signals. Two people see different sequences. A fixed question count and progress bar do not exist; instead a "clarity" read-out shows what the system understands.</td></tr>
+<tr><td><b>Always reversible</b></td><td>Each tile has three states: draws me, not for me, skip. Every action can be undone and goes into history.</td></tr>
+<tr><td><b>Understanding must exist in data</b></td><td>The interface can only say "you like X" if X is a record in the profile. Copy is generated from records, never invented.</td></tr>
+<tr><td><b>Language becomes components</b></td><td>Free text is parsed into editable chips (with remove, weight, scope). It never returns a paragraph.</td></tr>
+<tr><td><b>Intent outranks identity</b></td><td>Every preference carries a scope (always, this trip, off). Trip intent overrides long-term taste. Requirements are a separate, non-negotiable class.</td></tr>
+<tr><td><b>Skippable, resumable</b></td><td>Usable after any beat. The five-second path: skip. The profile keeps growing from behavior afterwards.</td></tr></table>
+</div></section>
+
+<section class="s"><div class="w">
+<div class="k">02 · Flow</div><h2>Seven beats. Any can be skipped; order adapts.</h2>
+<p class="lede">Beats are not screens in a wizard. The Living Travel DNA stays visible beside them from beat 2 onward (full-width on mobile as a collapsed strip that expands). The user can jump to any beat from the DNA itself.</p>
+<div class="flow">
+<div class="beat"><b>0 · Entry</b><h4>Introduction</h4><p>Editorial opener. Three actions: <i>Create my Travel DNA</i> · <i>Skip for now</i> · <i>Continue with my profile</i> (shown only if a local profile exists).</p><div class="out">Writes: consent to store locally; mode (new / skip / resume).</div></div>
+<div class="beat"><b>1 · See</b><h4>Photographic exploration</h4><p>Modular image set. Each image: draws me / not for me. Chosen images spawn the next, more specific set.</p><div class="out">Writes: environment + climate signals, visual affinities, avoids.</div></div>
+<div class="beat"><b>2 · Do</b><h4>Experiences and priority</h4><p>Interests surfaced from beat 1 plus others. Follow-ups are chosen by what was picked. Then a rearrange step sets importance.</p><div class="out">Writes: interest nodes with sub-interests and ranked weights.</div></div>
+<div class="beat"><b>3 · Feel</b><h4>Travel style</h4><p>Seven scales. Moving one rewrites an example day and swaps imagery.</p><div class="out">Writes: scale positions (0–100) plus flexibility per scale.</div></div>
+<div class="beat"><b>4 · Practical</b><h4>Stay, move, spend</h4><p>Accommodation and transport as arrangeable tiles. Walking tolerance slider. General spend, separate from trip budget. Optional requirements (clearly distinct).</p><div class="out">Writes: practical preferences; requirements (class = strict).</div></div>
+<div class="beat"><b>5 · Say</b><h4>In your own words</h4><p>Textarea, available from any beat. Parsed into editable interpretation chips with a short follow-up if ambiguous.</p><div class="out">Writes: explicit signals, source = "written", scope chosen per chip.</div></div>
+<div class="beat"><b>6 · Portrait</b><h4>Your Travel DNA</h4><p>Completed composition, plain-language description, and every item editable in place. Entry point to memory controls.</p><div class="out">Writes: confirmation timestamp; nothing else.</div></div>
+</div></div></section>
+
+<section class="s"><div class="w">
+<div class="k">03 · Interaction types</div><h2>Eight interaction patterns, each with a reason</h2>
+<table class="tbl"><tr><th>Pattern</th><th>Used for</th><th>Behavior</th><th>Why this and not a form</th></tr>
+<tr><td>Adaptive image field</td><td>Environments, climate, experiences</td><td>Tiles reflow, expand into sub-sets. Draw / not-for-me / skip.</td><td>Reactions to photographs reveal taste people cannot name.</td></tr>
+<tr><td>Expand-on-select</td><td>Narrowing (coast → secluded, club, town, water, resort)</td><td>Selected tile grows; siblings reflow into the next set.</td><td>Shows the system narrowing, not just collecting.</td></tr>
+<tr><td>Priority rearrange</td><td>Interest importance</td><td>Selected interests sit in a stack; drag (or arrow keys) to reorder; size reflects weight.</td><td>Ranking is physical and visible; avoids "rate each 1–5".</td></tr>
+<tr><td>Living scale</td><td>Seven travel-style axes</td><td>Continuous slider. Example day and image pair change as it moves. Optional "flexible" toggle.</td><td>People sit between poles; the consequence is shown, not just a number.</td></tr>
+<tr><td>Arrangeable stays</td><td>Accommodation, transport</td><td>Drag into "preferred / fine with / avoid". Multi-select.</td><td>Captures preference and tolerance in one gesture.</td></tr>
+<tr><td>Interpretation chips</td><td>Natural language output</td><td>Chip = concept + weight + scope. Edit, remove, promote, correct.</td><td>The user sees exactly what was understood.</td></tr>
+<tr><td>Scope selector</td><td>Any preference</td><td>Always · This trip only · Don't use anymore.</td><td>Separates identity from intention.</td></tr>
+<tr><td>Clarifying prompt</td><td>Ambiguity or conflict</td><td>One short question, inline, with 2–3 tap answers. Maximum one open at a time.</td><td>Asks only when the answer changes something.</td></tr></table>
+</div></section>
+
+<section class="s"><div class="w">
+<div class="k">04 · Adaptive selection logic</div><h2>The next set depends on what you reacted to</h2>
+<p class="lede">Working sketch. Tap an environment to see how the next set narrows. Tap a second-level tile to see the signals written. "Not for me" (right-click or long-press in the real build; here the ✕ button) writes a negative signal that is weaker than a positive and is never treated as a hard avoid unless you say so.</p>
+<div class="row" id="mode"><button class="chip" data-m="draw" aria-pressed="true">Draws me</button><button class="chip" data-m="no" aria-pressed="false">Not for me</button><button class="btn btn--secondary btn--sm" id="undo">Undo last</button><button class="btn btn--secondary btn--sm" id="reset">Reset</button></div>
+<div class="tree" id="tree"></div>
+<h3>Signals written <span class="sim">simulated engine</span></h3>
+<div class="log" id="log">Nothing yet.</div>
+<h3>Selection rules</h3>
+<ul>
+<li><b>Branching:</b> a tile owns a list of child tiles (curated dataset). After a "draws me", the next set = children of every drawn tile, trimmed to 6–8, plus one wildcard from a different family to avoid a filter bubble.</li>
+<li><b>Strength:</b> first tap = 0.4, a second tap in the same family = +0.3 (cap 1.0). "Not for me" = −0.3, decays after 30 days.</li>
+<li><b>Stop condition:</b> a family stops expanding when its leaf set is reached or when two consecutive sets get no reaction. The user can always choose "show different images".</li>
+<li><b>Climate:</b> asked as four large tiles (warm, mild, cool, tropical) with multi-select, and only after environments are known so the images shown are consistent with them.</li>
+</ul>
+</div></section>
+
+<section class="s"><div class="w">
+<div class="k">05 · Natural language to components</div><h2>Describe it, then edit what was understood</h2>
+<p class="lede">Working sketch of the simulated interpreter (<span class="sim">simulated · keyword and phrase rules</span>). It supports a fixed vocabulary, labelled as such in the UI. Try the example, or type phrases such as "quiet", "nightlife", "not touristy", "street food", "no fixed schedule".</p>
+<div class="two"><div>
+<textarea id="nl">I like going somewhere where I can spend the morning exploring different neighborhoods, find really good local restaurants and go out at night. I don't really like overly touristy places or having every single hour of my day planned.</textarea>
+<div class="row"><button class="btn btn--primary btn--sm" id="parse">Interpret</button></div></div>
+<div><div class="k">What I understood — editable</div><div class="row" id="chips"></div><div id="clar" class="beat" hidden></div></div></div>
+<h3>Rules</h3>
+<ul><li>A chip appears only for a phrase actually present in the text; the phrase is stored as <code>evidence</code> and highlighted on hover.</li>
+<li>Negation ("don't like touristy") produces an <b>avoid</b> chip, not a positive one.</li>
+<li>Every chip defaults to scope <b>this trip</b> if the text mentions a trip ("next trip", "this time"), otherwise <b>always</b>, and the user confirms or changes it before it is saved.</li>
+<li>Unrecognized text produces a "I didn't recognize this part" chip the user can map manually. The system never guesses.</li>
+<li>Replaceable: the interpreter is a function <code>interpret(text, context) → Interpretation[]</code>. A live model sits behind a server endpoint that returns the same shape (no key in the frontend).</li></ul>
+</div></section>
+
+<section class="s"><div class="w">
+<div class="k">06 · Layers of intent</div><h2>Six kinds of preference, one rule for who wins</h2>
+<table class="tbl"><tr><th>Layer</th><th>Example</th><th>Stored as</th><th>Priority when conflicting</th></tr>
+<tr><td>Strict requirement</td><td>Step-free entrance; nut allergy</td><td><code>requirements[]</code> (separate from preferences, class "strict")</td><td><b>1 · never overridden, never outscored</b></td></tr>
+<tr><td>Temporary circumstance</td><td>Travelling with a toddler this month</td><td>scope = temporary, expiry date</td><td>2</td></tr>
+<tr><td>Trip-specific</td><td>"Four quiet days"</td><td><code>tripIntent</code> (scope = trip)</td><td>3</td></tr>
+<tr><td>Flexible</td><td>"Happy either way"</td><td><code>flex</code> flag on any preference</td><td>Lowers weight; never excludes</td></tr>
+<tr><td>Long-term preference</td><td>Nightlife, cities, boutique stays</td><td>Travel DNA (scope = always)</td><td>4</td></tr>
+<tr><td>Inferred from behavior</td><td>Keeps saving small coastal towns</td><td>status = inferred (pending)</td><td>5 · does not affect results until confirmed (or shown as an "experiment" the user can see)</td></tr></table>
+<p>The same layering is applied to <b>spending</b>: <code>generalSpend</code> in the DNA, <code>tripBudget</code> in the trip. A general preference for boutique hotels is a weight, never a filter.</p>
+</div></section>
+
+<section class="s"><div class="w">
+<div class="k">07 · Living Travel DNA</div><h2>A portrait that forms while you choose</h2>
+<p class="lede">Concept for Stage C, defined here so the interactions feed it correctly. The portrait is a modular editorial composition: photography, a few expressive words, color blocks and a short derived description. No contour drawings. The layout is chosen from a small set of designed templates by the data, so it is varied but never random.</p>
+<div class="dna" id="dna">
+ <div style="grid-column:span 3;grid-row:span 3"><div class="ph ph--coast"></div><span>Coastal towns</span></div>
+ <div style="grid-column:span 2;grid-row:span 2"><div class="ph ph--food"></div><span>Local food · #1</span></div>
+ <div style="grid-column:span 1;grid-row:span 2;background:var(--c-green);color:var(--c-evergreen)">Slow, but out at night</div>
+ <div style="grid-column:span 2;grid-row:span 1;background:var(--c-evergreen)">Not touristy</div>
+ <div style="grid-column:span 1;grid-row:span 2"><div class="ph ph--street"></div><span>Neighborhoods</span></div>
+ <div style="grid-column:span 2;grid-row:span 1;background:var(--c-seafoam);color:var(--c-evergreen)">Boutique stays</div>
+ <div style="grid-column:span 3;grid-row:span 1;background:var(--surface-sunken);color:var(--text-primary)">TA·DNA — every tile is a record in your profile</div>
+</div>
+<ul>
+<li><b>Mapping:</b> each tile = a profile record. Weight → size; scope → label; confirmed vs inferred → solid vs outlined frame. Selecting an image visibly "flies" into its tile (shared-element transition) so cause and effect are legible.</li>
+<li><b>Templates:</b> five composition templates keyed by the dominant pattern (e.g. one lead interest, two co-leads, balanced). Within a template, tile order follows weight, so layouts are intentional and consistent.</li>
+<li><b>Description:</b> sentences are assembled from templates that read the top records. A sentence cannot be produced without a source record. Every phrase in it is clickable to its record.</li>
+<li><b>Responsive:</b> desktop 12-col mosaic; mobile a vertical stack of the same tiles in weight order.</li>
+</ul>
+</div></section>
+
+<section class="s"><div class="w">
+<div class="k">08 · What each interaction writes</div><h2>Data model</h2>
+<p>Extends the Workstream 1 profile structures (<code>userProfile</code>, <code>travelPreferences</code>, <code>changeHistory</code>). Every preference uses one shape so any part of the product can read it.</p>
+<pre class="code">Preference {
+  id, dimension,          // "interest" | "environment" | "climate" | "style" | "stay" | "transport" | "spend" | "social" | "avoid"
+  key,                    // "food.street-markets", "env.coast.secluded", "style.pace"
+  value,                  // number 0..1 | 0..100 for scales | boolean
+  weight,                 // 0..1 importance
+  polarity,               // "like" | "avoid"
+  scope,                  // "always" | "trip" | "temporary" | "off"
+  status,                 // "confirmed" | "inferred" | "pending"
+  flexible,               // boolean
+  source: { type: "image" | "selection" | "scale" | "written" | "edited" | "behavior" | "confirmed",
+            ref, evidence, at },
+  expires?
+}
+Requirement { id, kind: "accessibility" | "dietary" | "other", label, strict: true, private: true, at }  // never inferred
+Signal      { id, key, delta, source, at }                          // raw events; preferences are derived
+HistoryEntry{ id, action: "add|edit|remove|confirm|reject|reset", prefId, before, after, at }
+DNA         { preferences[], requirements[], signals[], history[], consent, version }</pre>
+<p>Module layout (matches the WS1 separation): <code>state/dna.store.js</code> (single store + localStorage) · <code>data/dna.catalog.js</code> (image tree, interests, scales, examples) · <code>services/signals.js</code> (apply/decay/derive) · <code>services/interpret.js</code> (swappable) · <code>services/describe.js</code> (template-based copy) · <code>ui/*</code> (presentation only). Other pages read <code>dna.select(…)</code>; none keep their own copy.</p>
+</div></section>
+
+<section class="s"><div class="w">
+<div class="k">09 · Honesty and control</div><h2>What is simulated, what is real, what you can delete</h2>
+<table class="tbl"><tr><th>Function</th><th>Now</th><th>Later</th></tr>
+<tr><td>Image branching</td><td>Curated dataset + deterministic rules <span class="sim">simulated</span></td><td>Model-ranked within the dataset</td></tr>
+<tr><td>Language interpretation</td><td>Phrase rules, fixed vocabulary <span class="sim">simulated</span></td><td>Server endpoint, same output shape</td></tr>
+<tr><td>Descriptions</td><td>Template sentences from records <span class="sim">simulated</span></td><td>Model-written, constrained to records</td></tr>
+<tr><td>Previews</td><td>Small curated sample content; <b>no compatibility scores</b></td><td>Recommendation engine</td></tr>
+<tr><td>Storage</td><td>localStorage only; "Delete my Travel DNA" erases everything</td><td>Optional account sync with explicit consent</td></tr></table>
+<p>A persistent line in the interface states: "Interpretations in this prototype are rule-based, not AI-generated." Inferred changes are always proposed in context ("You've saved four small coastal towns. Prioritize them?  Yes · Edit · No") and never applied silently. Requirements are never inferred from images or behavior.</p>
+</div></section>
+
+<section class="s"><div class="w">
+<div class="k">10 · Decisions for you</div><h2>Please react to these</h2>
+<ol>
+<li><b>Persistent portrait beside the beats</b> vs revealing it only at the end. I recommend persistent, since it is the clearest proof of adaptation.</li>
+<li><b>Clarity read-out instead of a progress bar:</b> a short phrase such as "I have a good sense of where you like to go; less on how you like to spend your days" that points to the weakest area. OK?</li>
+<li><b>Order:</b> default See → Do → Feel → Practical, with Say available anywhere. Should natural language come first for some users (typed-first path)?</li>
+<li><b>"Not for me"</b> as a first-class action on every tile, with weaker weight than "draws me". Agree?</li>
+<li><b>Open Water with sans headings</b> is applied here. The serif-heading variant remains available and untouched.</li>
+<li><b>Photography:</b> Stage B needs real images for the branching set (~60). May I source licensed or free-license photos, with your approval before any download?</li>
+</ol>
+<p class="lede">Stage B is not started. Say what to change in the flow, or approve it.</p>
+</div></section>
+
+<script>
+const T={
+ coast:{l:'Coast',ph:'ph--coast',kids:[['Secluded beaches','ph--coast'],['Beach clubs','ph--people'],['Coastal towns','ph--street'],['Water activities','ph--coast'],['Luxury resorts','ph--arch']]},
+ city:{l:'Cities',ph:'ph--street',kids:[['Architecture','ph--arch'],['Nightlife','ph--street'],['Museums','ph--arch'],['Local markets','ph--food'],['Cultural neighborhoods','ph--people']]},
+ mountain:{l:'Mountains',ph:'ph--ridge',kids:[['Alpine hikes','ph--ridge'],['Mountain villages','ph--street'],['Lakes','ph--coast'],['Huts and slow stays','ph--arch']]},
+ history:{l:'Historic towns',ph:'ph--arch',kids:[['Old quarters','ph--street'],['Ruins','ph--arch'],['Castle towns','ph--ridge'],['Living traditions','ph--people']]}
+};
+let st=[],mode='draw',cur=null,log=[];
+const $=s=>document.querySelector(s),tree=$('#tree');
+const tile=(k,l,ph,fam,lvl)=>`<button class="tile ${lvl?'':'tall'}" data-k="${k}" data-f="${fam}" data-l="${lvl}" aria-pressed="false"><div class="ph ${ph}"></div><span>${l}</span></button>`;
+function draw(){ tree.innerHTML=cur?T[cur].kids.map(([l,p])=>tile(cur+'.'+l.toLowerCase().replace(/\W+/g,'-'),l,p,cur,1)).join('')+`<button class="tile" data-back><span style="position:static;display:block;padding:12px;color:var(--text-on-brand)">← Back to environments</span></button>`:Object.entries(T).map(([k,v])=>tile('env.'+k,v.l,v.ph,k,0)).join('');
+ st.forEach(s=>{const el=tree.querySelector(`[data-k="${s.key}"]`);if(el){el.setAttribute('aria-pressed',s.d>0);if(s.d<0)el.classList.add('no')}}); out();}
+function out(){ $('#log').textContent=log.length?st.map(s=>`${s.d>0?'+':''}${s.d.toFixed(1)}  ${s.key}   source:image  status:inferred  scope:always`).join('\n')+'\n\nDerived (strength capped at 1.0):\n'+Object.entries(st.reduce((a,s)=>(a[s.key]=Math.max(-1,Math.min(1,(a[s.key]||0)+s.d)),a),{})).map(([k,v])=>`${k} = ${v.toFixed(1)}`).join('\n'):'Nothing yet.'}
+tree.addEventListener('click',e=>{const b=e.target.closest('.tile');if(!b)return;if('back' in b.dataset){cur=null;return draw()}
+ const d=mode==='draw'?(st.filter(s=>s.key===b.dataset.k&&s.d>0).length?0.3:0.4):-0.3;st.push({key:b.dataset.k,d});log.push(b.dataset.k);
+ if(b.dataset.l==='0'&&d>0)cur=b.dataset.f;draw()});
+$('#mode').addEventListener('click',e=>{const c=e.target.closest('[data-m]');if(!c)return;mode=c.dataset.m;document.querySelectorAll('#mode [data-m]').forEach(x=>x.setAttribute('aria-pressed',x===c))});
+$('#undo').onclick=()=>{st.pop();log.pop();if(!st.length)cur=null;draw()};$('#reset').onclick=()=>{st=[];log=[];cur=null;draw()};draw();
+
+// simulated interpreter (rule based; same output shape a live model would return)
+const RULES=[[/neighbo(u)?rhoods?/i,'Neighborhood exploration','interest'],[/(local )?restaurants?|local food|street food|eat/i,'Local food','interest'],[/go out at night|nightlife|bars?|clubs?/i,'Nightlife','interest'],[/quiet|relax|slow/i,'Quiet and relaxed','style'],[/museums?|galler/i,'Museums','interest'],[/market/i,'Local markets','interest'],[/beach|coast/i,'Coastal','env']];
+const NEG=[[/(not|n't|don't|dislike|avoid)[^.]*touristy/i,'Overly touristy places'],[/(not|n't|don't|dislike|avoid)[^.]*(planned|schedule|itinerary)/i,'Fully scheduled days'],[/(not|n't|don't|dislike|avoid)[^.]*crowd/i,'Crowds']];
+let chips=[];
+function interpret(t){const o=[];RULES.forEach(([r,l,d])=>{const m=t.match(r);if(m&&!NEG.some(n=>n[0].test(t)&&n[0].exec(t)[0].includes(m[0])))o.push({label:l,dim:d,pol:'like',ev:m[0],scope:/next trip|this trip|this time/i.test(t)?'trip':'always',w:.6})});
+ NEG.forEach(([r,l])=>{const m=t.match(r);if(m)o.push({label:l,dim:'avoid',pol:'avoid',ev:m[0],scope:'always',w:.6})});
+ if(NEG[1][0].test(t))o.push({label:'Flexible scheduling',dim:'style',pol:'like',ev:'inferred from the negation above',scope:'always',w:.5,derived:true});
+ if(/independent|on my own|myself/i.test(t)||/explor/i.test(t))o.push({label:'Independent exploration',dim:'style',pol:'like',ev:(t.match(/independent|on my own|myself|explor\w+/i)||[''])[0],scope:'always',w:.5});
+ return o}
+function paint(){const h=$('#chips');h.innerHTML=chips.map((c,i)=>`<span class="chip" title="Evidence: “${c.ev}”${c.derived?' (derived, please confirm)':''}" style="${c.pol==='avoid'?'border-style:dashed':''}">${c.pol==='avoid'?'Avoid · ':''}${c.label} <small>· ${c.scope==='trip'?'this trip':'always'}</small> <button data-s="${i}" aria-label="Toggle scope" style="border:0;background:none;cursor:pointer">⇄</button><button data-x="${i}" aria-label="Remove ${c.label}" style="border:0;background:none;cursor:pointer">✕</button></span>`).join('')||'<small>Nothing recognized.</small>';
+ const cl=$('#clar'),amb=chips.find(c=>c.label==='Nightlife'&&c.pol==='like'&&chips.some(x=>x.label==='Quiet and relaxed'));
+ if(amb){cl.hidden=false;cl.innerHTML='<b>One question</b><p>Is nightlife something you want on <i>every</i> trip, or just not this one?</p><button class="btn btn--secondary btn--sm" data-a="always">Every trip</button> <button class="btn btn--secondary btn--sm" data-a="trip">Only some</button>'}else cl.hidden=true}
+$('#parse').onclick=()=>{chips=interpret($('#nl').value);paint()};
+$('#chips').addEventListener('click',e=>{const x=e.target.closest('[data-x]'),s=e.target.closest('[data-s]');if(x)chips.splice(+x.dataset.x,1);if(s){const c=chips[+s.dataset.s];c.scope=c.scope==='trip'?'always':'trip'}paint()});
+$('#clar').addEventListener('click',e=>{const a=e.target.closest('[data-a]');if(!a)return;const c=chips.find(c=>c.label==='Nightlife');c.scope=a.dataset.a;paint()});
+$('#parse').click();
+</script>
+</body></html>

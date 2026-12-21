@@ -1,0 +1,209 @@
+/* ==========================================================================
+   DESIGN TOKENS  ·  single source of truth
+   Layers:  1. Primitives (approved palette + derived)  2. Semantic roles
+            3. Typography  4. Space / shape / elevation  5. Motion  6. Layout
+   Components must reference SEMANTIC tokens only, never primitives.
+   ========================================================================== */
+
+/* Typefaces are centralised here. To replace a typeface, change these three
+   variables (and the <link>/@font-face that loads it). Nothing else references a family name. */
+:root {
+  --font-serif: 'Instrument Serif', 'Iowan Old Style', Georgia, serif;
+  --font-sans:  'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-numeric-features: 'tnum' 1, 'cv11' 1;   /* tabular figures for prices, times, coordinates */
+}
+
+:root {
+  /* ── 1. PRIMITIVES ───────────────────────────────────────────────────── */
+  /* Core palette */
+  --c-evergreen: #103C35;   /* primary brand            */
+  --c-green:     #37E59D;   /* Tripadvisor Green        */
+  --c-seafoam:   #BDF3D1;   /* personalization / agent  */
+  --c-teal:      #152F2F;   /* deep teal                */
+  --c-glacier:   #E8F0FF;   /* context / transport      */
+  --c-ivory:     #F7F5EE;   /* editorial surface        */
+  --c-white:     #FAFAF7;   /* application surface      */
+  --c-sage:      #D9E3D9;   /* muted sage               */
+  --c-charcoal:  #181D1A;   /* functional text          */
+  --c-slate:     #282F35;   /* functional text, 2nd     */
+
+  /* Derived: states and accessibility */
+  --c-evergreen-hover:  #0C2F2A;
+  --c-evergreen-active: #08241F;
+  --c-green-hover:      #2BCB87;
+  --c-green-active:     #22B576;
+  --c-seafoam-hover:    #A9EBC1;
+  --c-sage-border:      #7B8C83;   /* 3.25:1 on Ivory, for input and control boundaries */
+  --c-ink-muted:        #53605A;   /* secondary text, 6.0:1 on Ivory                  */
+  --c-ink-muted-dark:   #A9BDB4;   /* secondary text on Deep Teal, 7.2:1             */
+
+  /* Status */
+  --c-success-ink: #17603D;  --c-success-tint: #DDF3E4;  --c-success-ink-dark: #6EE7A8;
+  --c-warning-ink: #7A4F00;  --c-warning-tint: #FFF1CC;  --c-warning-ink-dark: #F5C451;
+  --c-error-ink:   #A3241B;  --c-error-tint:   #FDE6E3;  --c-error-ink-dark:   #FF9C92;
+
+  /* ── 2. SEMANTIC ROLES · light theme (default) ───────────────────────── */
+  --surface-canvas:  var(--c-ivory);                 /* editorial pages, discovery   */
+  --surface-app:     var(--c-white);                 /* planning workspace panels    */
+  --surface-raised:  var(--c-white);
+  --surface-sunken:  color-mix(in srgb, var(--c-sage) 38%, var(--c-ivory));
+  --surface-brand:   var(--c-evergreen);             /* hero bands, nav on photo     */
+  --surface-inverse: var(--c-teal);
+
+  --text-primary:    var(--c-charcoal);
+  --text-secondary:  var(--c-ink-muted);
+  --text-brand:      var(--c-evergreen);
+  --text-on-brand:   var(--c-ivory);
+  --text-on-action:  var(--c-teal);                  /* text on Tripadvisor Green    */
+  --text-disabled:   color-mix(in srgb, var(--c-charcoal) 38%, var(--c-ivory));
+
+  --border-subtle:   var(--c-sage);                  /* dividers, card edges         */
+  --border-control:  var(--c-sage-border);           /* inputs, unselected controls  */
+  --border-strong:   var(--c-evergreen);
+
+  --action-bg:           var(--c-green);             /* primary actions ONLY         */
+  --action-bg-hover:     var(--c-green-hover);
+  --action-bg-active:    var(--c-green-active);
+  --action-fg:           var(--c-teal);
+  --brand-bg-hover:      var(--c-evergreen-hover);
+  --brand-bg-active:     var(--c-evergreen-active);
+
+  --selected-bg:         var(--c-evergreen);         /* selected chip, tab, option   */
+  --selected-fg:         var(--c-ivory);
+  --selected-mark:       var(--c-green);             /* check/indicator on evergreen */
+  --focus-ring:          var(--c-evergreen);         /* green fails 3:1 on light     */
+
+  --agent-bg:            var(--c-seafoam);           /* personalization + agent      */
+  --agent-bg-hover:      var(--c-seafoam-hover);
+  --agent-fg:            var(--c-evergreen);
+  --agent-edge:          color-mix(in srgb, var(--c-evergreen) 28%, var(--c-seafoam));
+
+  --context-bg:          var(--c-glacier);           /* transport + contextual info  */
+  --context-fg:          var(--c-slate);
+
+  --success-fg: var(--c-success-ink); --success-bg: var(--c-success-tint);
+  --warning-fg: var(--c-warning-ink); --warning-bg: var(--c-warning-tint);
+  --error-fg:   var(--c-error-ink);   --error-bg:   var(--c-error-tint);
+
+  --scrim-bottom: rgb(21 47 47 / .42);
+  --scrim-top:    rgb(21 47 47 / .28);
+
+  /* ── 3. TYPOGRAPHY ───────────────────────────────────────────────────── */
+  --font-display: var(--font-serif);   /* mode-aware heading face, see [data-mode] */
+  --font-heading: var(--font-serif);
+  --font-ui:      var(--font-sans);
+
+  /* Fluid sizes. Each hits the brief's desktop range at a 1440px viewport. */
+  --fs-hero:      clamp(3.5rem,  2.2rem  + 5.6vw, 7rem);      /* 56 → 112  (≈112 @1440) */
+  --fs-dest-hero: clamp(3rem,    1.8rem  + 4.2vw, 6rem);      /* 48 → 96   (≈89  @1440) */
+  --fs-h1:        clamp(2.25rem, 1.6rem  + 2.4vw, 4rem);      /* 36 → 64   (≈60  @1440) */
+  --fs-h2:        clamp(1.75rem, 1.4rem  + 1.1vw, 2.5rem);    /* 28 → 40   (≈38  @1440) */
+  --fs-dest-name: clamp(1.5rem,  1.3rem  + .5vw,  1.75rem);   /* 24 → 28   (≈28  @1440) */
+  --fs-h3:        clamp(1.125rem,1.05rem + .2vw,  1.25rem);   /* 18 → 20                */
+  --fs-body:      1rem;                                       /* 16 */
+  --fs-control:   .875rem;                                    /* 14 */
+  --fs-meta:      .75rem;                                     /* 12 */
+
+  --lh-hero: .92;  --lh-display: 1;  --lh-h1: 1.02;  --lh-h2: 1.1;  --lh-name: 1.1;
+  --lh-h3: 1.3;    --lh-body: 1.55;  --lh-control: 1.4;  --lh-meta: 1.35;
+
+  --ls-hero: -.025em;  --ls-display: -.02em;  --ls-h1: -.015em;  --ls-h2: -.01em;
+  --ls-h3: -.005em;    --ls-body: 0;           --ls-meta: .02em;   --ls-caps: .08em;
+
+  --fw-regular: 400;  --fw-medium: 500;  --fw-semibold: 600;
+
+  /* ── 4. SPACE · SHAPE · ELEVATION ────────────────────────────────────── */
+  --space-1: 4px;  --space-2: 8px;  --space-3: 12px;  --space-4: 16px;  --space-5: 24px;
+  --space-6: 32px; --space-7: 48px; --space-8: 64px;  --space-9: 96px;
+
+  --radius-sm: 8px;      /* buttons, inputs, chips, tags               */
+  --radius-md: 12px;     /* cards, panels, dialogs                      */
+  --radius-lg: 16px;     /* large photographic surfaces                 */
+  --radius-full: 999px;  /* avatars, status dots only                   */
+
+  --border-w: 1px;
+  --shadow-raised:  0 1px 2px rgb(16 60 53 / .06), 0 4px 12px rgb(16 60 53 / .06);
+  --shadow-lifted:  0 2px 4px rgb(16 60 53 / .05), 0 8px 24px rgb(16 60 53 / .10);
+  --shadow-overlay: 0 12px 32px rgb(21 47 47 / .18), 0 2px 6px rgb(21 47 47 / .08);
+
+  --control-h-sm: 36px;  --control-h: 44px;  --control-h-lg: 48px;
+  --input-h: 48px;       --input-h-lg: 56px;
+  --icon-size: 24px;     --icon-stroke: 1.5;
+
+  /* ── 5. MOTION ───────────────────────────────────────────────────────── */
+  --dur-instant: 100ms;  --dur-fast: 160ms;  --dur-base: 240ms;
+  --dur-slow: 400ms;     --dur-spatial: 560ms;     /* spatial = map moves, reflow of itinerary */
+  --ease-standard:   cubic-bezier(.2, 0, 0, 1);
+  --ease-decelerate: cubic-bezier(0, 0, 0, 1);      /* entering                */
+  --ease-accelerate: cubic-bezier(.3, 0, 1, 1);     /* leaving                 */
+  --ease-emphasized: cubic-bezier(.3, 0, 0, 1);     /* ranking / itinerary reorder */
+
+  /* ── 6. LAYOUT ───────────────────────────────────────────────────────── */
+  --grid-cols: 12;
+  --grid-margin: 48px;
+  --grid-gutter: 24px;
+  --container-max: 1440px;
+  --measure: 66ch;                  /* long-form reading width */
+  --nav-h: 72px;
+
+  --z-nav: 100;  --z-sticky: 150;  --z-overlay: 200;  --z-dialog: 300;  --z-toast: 400;
+}
+
+/* Breakpoints (custom properties cannot be used inside @media; values are fixed here and in layout.css)
+     mobile   < 640     4 cols · margin 20 · gutter 16
+     tablet   640–1023  8 cols · margin 32 · gutter 20
+     desktop  ≥ 1024    12 cols · margin 48 · gutter 24
+     workspace ≥ 1200   three-panel 3 : 6 : 3
+     wide     ≥ 1440    container stops growing, margins grow                                  */
+@media (max-width: 1023.98px) { :root { --grid-cols: 8; --grid-margin: 32px; --grid-gutter: 20px; --nav-h: 64px; } }
+@media (max-width: 639.98px)  { :root { --grid-cols: 4; --grid-margin: 20px; --grid-gutter: 16px; } }
+
+/* ── Dark theme: Deep Teal canvas, Evergreen surfaces ─────────────────── */
+[data-theme='dark'] {
+  --surface-canvas:  var(--c-teal);
+  --surface-app:     color-mix(in srgb, var(--c-evergreen) 62%, var(--c-teal));
+  --surface-raised:  var(--c-evergreen);
+  --surface-sunken:  color-mix(in srgb, var(--c-charcoal) 45%, var(--c-teal));
+  --surface-brand:   var(--c-evergreen);
+  --surface-inverse: var(--c-ivory);
+
+  --text-primary:   var(--c-ivory);
+  --text-secondary: var(--c-ink-muted-dark);
+  --text-brand:     var(--c-green);
+  --text-on-brand:  var(--c-ivory);
+  --text-disabled:  color-mix(in srgb, var(--c-ivory) 35%, var(--c-teal));
+
+  --border-subtle:  color-mix(in srgb, var(--c-sage) 18%, var(--c-teal));
+  --border-control: #6F8C80;
+  --border-strong:  var(--c-seafoam);
+
+  --brand-bg-hover:  color-mix(in srgb, var(--c-evergreen) 80%, var(--c-seafoam));
+  --brand-bg-active: color-mix(in srgb, var(--c-evergreen) 65%, var(--c-seafoam));
+
+  --selected-bg: var(--c-green);  --selected-fg: var(--c-teal);  --selected-mark: var(--c-teal);
+  --focus-ring:  var(--c-green);
+
+  --agent-bg:   color-mix(in srgb, var(--c-seafoam) 14%, var(--c-evergreen));
+  --agent-bg-hover: color-mix(in srgb, var(--c-seafoam) 22%, var(--c-evergreen));
+  --agent-fg:   var(--c-seafoam);
+  --agent-edge: color-mix(in srgb, var(--c-seafoam) 38%, var(--c-evergreen));
+
+  --context-bg: color-mix(in srgb, var(--c-glacier) 12%, var(--c-teal));
+  --context-fg: var(--c-glacier);
+
+  --success-fg: var(--c-success-ink-dark); --success-bg: color-mix(in srgb, var(--c-success-ink-dark) 14%, var(--c-teal));
+  --warning-fg: var(--c-warning-ink-dark); --warning-bg: color-mix(in srgb, var(--c-warning-ink-dark) 14%, var(--c-teal));
+  --error-fg:   var(--c-error-ink-dark);   --error-bg:   color-mix(in srgb, var(--c-error-ink-dark) 14%, var(--c-teal));
+
+  --shadow-raised:  0 1px 2px rgb(0 0 0 / .3);
+  --shadow-overlay: 0 12px 32px rgb(0 0 0 / .45);
+}
+
+/* ── Mode: same identity, two registers ───────────────────────────────── */
+[data-mode='discovery'] { --font-heading: var(--font-serif); --font-display: var(--font-serif); }
+[data-mode='planning']  { --font-heading: var(--font-sans);  --font-display: var(--font-sans); }
+
+/* ── Reduced motion: tokens collapse; components never need to check ──── */
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur-instant: .01ms; --dur-fast: .01ms; --dur-base: .01ms; --dur-slow: .01ms; --dur-spatial: .01ms; }
+}

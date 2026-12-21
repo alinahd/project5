@@ -1,0 +1,43 @@
+/* LAYOUT · container, 12/8/4 column grid, living-itinerary workspace. */
+.container { width: 100%; max-width: var(--container-max); margin-inline: auto; padding-inline: var(--grid-margin); }
+@media (min-width: 1536px) { .container { max-width: calc(var(--container-max) + 2 * var(--grid-margin)); } }  /* wide: margins grow, content stops at 1440 */
+
+.grid { display: grid; grid-template-columns: repeat(var(--grid-cols), minmax(0, 1fr)); column-gap: var(--grid-gutter); row-gap: var(--grid-gutter); }
+.grid--tight { row-gap: var(--space-4); }
+
+/* Column spans (desktop 12). Tablet = 8 cols, mobile = 4: spans collapse proportionally. */
+.col-1 { grid-column: span 1; } .col-2 { grid-column: span 2; } .col-3 { grid-column: span 3; }
+.col-4 { grid-column: span 4; } .col-5 { grid-column: span 5; } .col-6 { grid-column: span 6; }
+.col-7 { grid-column: span 7; } .col-8 { grid-column: span 8; } .col-9 { grid-column: span 9; }
+.col-10 { grid-column: span 10; } .col-12 { grid-column: 1 / -1; }
+@media (max-width: 1023.98px) {  /* 8 columns */
+  .col-1, .col-2, .col-3, .col-4 { grid-column: span 4; }
+  .col-5, .col-6, .col-7, .col-8, .col-9, .col-10 { grid-column: span 8; }
+  .col-md-4 { grid-column: span 4; } .col-md-8 { grid-column: 1 / -1; }
+}
+@media (max-width: 639.98px) {   /* 4 columns */
+  [class*='col-'] { grid-column: 1 / -1; }
+  .col-m-2 { grid-column: span 2; }
+}
+
+.stack > * + * { margin-top: var(--stack-gap, var(--space-4)); }
+.cluster { display: flex; flex-wrap: wrap; align-items: center; gap: var(--cluster-gap, var(--space-2)); }
+
+/* Section rhythm */
+.section { padding-block: var(--space-9); }
+@media (max-width: 1023.98px) { .section { padding-block: var(--space-8); } }
+@media (max-width: 639.98px)  { .section { padding-block: var(--space-7); } }
+
+/* ── Living Itinerary workspace: 3 : 6 : 3 ──────────────────────────────
+   ≥1200  three panels in one viewport-height workspace, each scrolls independently
+   768–1199  Itinerary + Intelligence side by side (7:5); Constraints become a left drawer
+   <768   one panel at a time, switched by a bottom segmented control; proposals surface
+          as a bottom sheet over the itinerary, constraints as a full-height sheet            */
+.workspace { display: grid; gap: var(--grid-gutter); grid-template-columns: minmax(0, 3fr) minmax(0, 6fr) minmax(0, 3fr); height: calc(100dvh - var(--nav-h)); padding: var(--grid-gutter) var(--grid-margin); }
+.workspace__panel { min-width: 0; overflow: auto; background: var(--surface-app); border: var(--border-w) solid var(--border-subtle); border-radius: var(--radius-md); }
+.workspace__panel > header { position: sticky; top: 0; z-index: 1; background: inherit; padding: var(--space-4) var(--space-5); border-bottom: var(--border-w) solid var(--border-subtle); }
+@media (max-width: 1199.98px) { .workspace { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); } .workspace__panel--constraints { display: none; } }
+@media (max-width: 767.98px)  { .workspace { display: block; height: auto; padding: 0 0 80px; } .workspace__panel { border-radius: 0; border-inline: 0; } .workspace__panel:not([data-active]) { display: none; } }
+
+/* Grid items may shrink below their content's min-content width (prevents blow-out on narrow screens) */
+.grid > * { min-width: 0; }

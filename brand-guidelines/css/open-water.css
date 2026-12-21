@@ -1,0 +1,60 @@
+/* OPEN WATER (copied from the product, 13 December 2026)
+   A token-only override of the base system. No component CSS changes.
+   Cool surfaces, Source Serif 4, tide blue, smaller more functional serif. */
+:root[data-direction='open-water'] {
+  --font-serif: 'Source Serif 4', 'Iowan Old Style', Georgia, serif;
+  --fw-display: 500;
+
+  /* Open Water colours */
+  --c-mist:        #F2F7F7;   /* cool ground replacing Warm Ivory        */
+  --c-mist-white:  #FBFDFD;   /* panels, replacing Soft White            */
+  --c-mist-border: #D2E1E3;
+  --c-tide:        #1F5F7A;   /* mid blue: links, transport, map water   */
+  --c-tide-hover:  #184D64;
+  --c-ink-muted:   #48606A;
+
+  --surface-canvas: var(--c-mist);
+  --surface-app:    var(--c-mist-white);
+  --surface-raised: var(--c-mist-white);
+  --surface-sunken: color-mix(in srgb, var(--c-glacier) 62%, var(--c-mist));
+  --text-secondary: var(--c-ink-muted);
+  --border-subtle:  var(--c-mist-border);
+  --border-control: #6A8791;
+  --text-link:      var(--c-tide);
+
+  --context-bg: var(--c-glacier);
+  --context-fg: var(--c-tide);
+
+  --shadow-raised:  0 1px 2px rgb(31 95 122 / .08), 0 4px 12px rgb(31 95 122 / .07);
+
+  /* Smaller, sturdier serif; less poster, more working headline */
+  --fs-hero:      clamp(3rem,   1.9rem + 4.4vw, 5.25rem);   /* 48 → 84 */
+  --fs-dest-hero: clamp(2.5rem, 1.6rem + 3.2vw, 4.5rem);
+  --fs-h1:        clamp(2rem,   1.5rem + 1.8vw, 3.25rem);
+  --fs-h2:        clamp(1.625rem, 1.3rem + 1vw, 2.25rem);
+  --lh-hero: 1.02;  --lh-display: 1.04;  --lh-h1: 1.08;  --lh-h2: 1.15;
+  --ls-hero: -.02em; --ls-display: -.015em; --ls-h1: -.012em;
+}
+
+:root[data-direction='open-water'][data-theme='dark'] {
+  --surface-canvas: var(--c-teal);
+  --surface-app: color-mix(in srgb, var(--c-evergreen) 62%, var(--c-teal));
+  --surface-raised: var(--c-evergreen);
+  --surface-sunken: color-mix(in srgb, var(--c-charcoal) 45%, var(--c-teal));
+  --text-secondary: #A9C3CC;
+  --border-subtle: color-mix(in srgb, var(--c-glacier) 16%, var(--c-teal));
+  --border-control: #6F9099;
+  --context-bg: color-mix(in srgb, var(--c-glacier) 12%, var(--c-teal));
+  --context-fg: var(--c-glacier);
+  --shadow-raised: 0 1px 2px rgb(0 0 0 / .3);
+}
+
+/* Flat, brand-coloured fields do the work beige used to do */
+[data-direction='open-water'] .ds-hero { background: var(--c-evergreen); }
+[data-direction='open-water'] .ds-sec:nth-of-type(even) { background: var(--c-mist-white); }
+[data-direction='open-water'][data-theme='dark'] .ds-sec:nth-of-type(even) { background: var(--surface-app); }
+[data-direction='open-water'] .nav__link:hover { background: color-mix(in srgb, var(--c-tide) 10%, transparent); }
+[data-direction='open-water'] a:not([class]) { color: var(--text-link); }
+[data-direction='open-water'] .ticket__stub { background: var(--c-glacier); }
+[data-direction='open-water'][data-theme='dark'] .ticket__stub { background: var(--surface-sunken); }
+

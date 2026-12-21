@@ -1,0 +1,450 @@
+{
+ "coast": {
+  "title": "File:Baltic Sea view from Schmiedeberg hill in Rerik, 2025-06-23.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Baltic_Sea_view_from_Schmiedeberg_hill_in_Rerik,_2025-06-23.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Radomianin",
+  "query": "sea coast cliffs beach"
+ },
+ "city": {
+  "title": "File:Seattle I-5 skyline dllu.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Seattle_I-5_skyline_dllu.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Dllu",
+  "query": "downtown skyline dusk"
+ },
+ "history": {
+  "title": "File:Olsztyn 2023 039 Old Town Hall.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Olsztyn_2023_039_Old_Town_Hall.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Scotch Mist",
+  "query": "medieval old town square"
+ },
+ "mountain": {
+  "title": "File:Bergtocht van Gimillan (1805m.) naar Colle Tsa Sètse in Cogne Valley (Italië). Zicht op de omringende alpen 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bergtocht_van_Gimillan_(1805m.)_naar_Colle_Tsa_S%C3%A8tse_in_Cogne_Valley_(Itali%C3%AB)._Zicht_op_de_omringende_alpen_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Dominicus Johannes Bergsma",
+  "query": "alpine mountains peaks"
+ },
+ "country": {
+  "title": "File:Winter countryside view at Sweet Cheeks Winery.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Winter_countryside_view_at_Sweet_Cheeks_Winery.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "RickObst",
+  "query": "countryside vineyard hills"
+ },
+ "forest": {
+  "title": "File:Beech forest Mátra in winter.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Beech_forest_M%C3%A1tra_in_winter.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Susulyka",
+  "query": "sunlight through forest trees"
+ },
+ "tropical": {
+  "title": "File:Koh Mak (island), Thailand, Palm trees on the beach.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Koh_Mak_(island),_Thailand,_Palm_trees_on_the_beach.jpg",
+  "license": "CC BY 4.0",
+  "author": "Vyacheslav Argenberg",
+  "query": "tropical beach palm"
+ },
+ "remote": {
+  "title": "File:Majestic Mt. Api Himal in Api Nampa Conservation Area, Sudurpaschim.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Majestic_Mt._Api_Himal_in_Api_Nampa_Conservation_Area,_Sudurpaschim.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Sunuwargr",
+  "query": "remote wilderness landscape"
+ },
+ "coast-secluded": {
+  "title": "File:Secluded Cove with Beach near Craig y Gwbert - geograph.org.uk - 7367338.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Secluded_Cove_with_Beach_near_Craig_y_Gwbert_-_geograph.org.uk_-_7367338.jpg",
+  "license": "CC BY-SA 2.0",
+  "author": "Sandy Gerrard",
+  "query": "secluded cove beach"
+ },
+ "coast-clubs": {
+  "title": "File:Scheveningen, beach cafe - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Scheveningen,_beach_cafe_-_panoramio.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "josefstuefer",
+  "query": "beach bar tables sea"
+ },
+ "coast-towns": {
+  "title": "File:Revhusen Ystad (1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Revhusen_Ystad_(1).jpg",
+  "license": "CC BY 3.0",
+  "author": "Foto: Jonn Leffmann",
+  "query": "fishing village harbour"
+ },
+ "coast-water": {
+  "title": "File:Sea Kayak.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Sea_Kayak.JPG",
+  "license": "CC BY 3.0",
+  "author": "Thruxton",
+  "query": "kayak sea"
+ },
+ "coast-resorts": {
+  "title": "File:Reception lounge at Amantaka luxury Resort & Hotel at blue hour in Luang Prabang Laos.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Reception_lounge_at_Amantaka_luxury_Resort_%26_Hotel_at_blue_hour_in_Luang_Prabang_Laos.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Basile Morin",
+  "query": "luxury resort pool hotel"
+ },
+ "city-architecture": {
+  "title": "File:Windows of the Frost Building (Toronto, Canada).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Windows_of_the_Frost_Building_(Toronto,_Canada).jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Maksim Sokolov (maxergon.com)",
+  "query": "modern architecture building facade"
+ },
+ "city-nightlife": {
+  "title": "File:Price Building illuminated at night in Quebec City.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Price_Building_illuminated_at_night_in_Quebec_City.jpg",
+  "license": "CC0",
+  "author": "Wilfredo Rodríguez (Wilfredor)",
+  "query": "city street at night lights"
+ },
+ "city-museums": {
+  "title": "File:Hala główna Galerii Elektrownia w Czeladzi z ekspozycją maszyn i urządzeń pokopalnianych.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hala_g%C5%82%C3%B3wna_Galerii_Elektrownia_w_Czeladzi_z_ekspozycj%C4%85_maszyn_i_urz%C4%85dze%C5%84_pokopalnianych.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Krzysztof Popławski",
+  "query": "museum interior exhibition hall"
+ },
+ "city-markets": {
+  "title": "File:Municipal Market of São Paulo city.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Municipal_Market_of_S%C3%A3o_Paulo_city.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Wilfredo Rodríguez (Wilfredor)",
+  "query": "food market stalls"
+ },
+ "city-neighborhoods": {
+  "title": "File:2026 Mural. Creación colaborativa. Elas tamén pintan 2017. Rúa García Prieto 35. Compostela.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2026_Mural._Creaci%C3%B3n_colaborativa._Elas_tam%C3%A9n_pintan_2017._R%C3%BAa_Garc%C3%ADa_Prieto_35._Compostela.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Luis Miguel Bugallo Sánchez",
+  "query": "neighbourhood street murals"
+ },
+ "history-old-quarters": {
+  "title": "File:Clothes line on Old Town street, Dubrovnik, Croatia (approximate GPS location) (PPL2-Enhanced) julesvernex2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Clothes_line_on_Old_Town_street,_Dubrovnik,_Croatia_(approximate_GPS_location)_(PPL2-Enhanced)_julesvernex2.jpg",
+  "license": "CC BY 4.0",
+  "author": "Jules Verne Times Two",
+  "query": "old town narrow street"
+ },
+ "history-ruins": {
+  "title": "File:At Sardinia 2024 045.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:At_Sardinia_2024_045.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Photograph by Mike Peel (www.mikepeel.net).",
+  "query": "Roman ruins columns"
+ },
+ "history-castle": {
+  "title": "File:Castle of Good Hope, Cape Town 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Castle_of_Good_Hope,_Cape_Town_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Bernard Gagnon",
+  "query": "castle town"
+ },
+ "mountain-villages": {
+  "title": "File:Landscape Arnisee-region.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Landscape_Arnisee-region.JPG",
+  "license": "CC BY-SA 2.5",
+  "author": "Simon Koopmann",
+  "query": "mountain village"
+ },
+ "mountain-lakes": {
+  "title": "File:Nundkol and Gangabal Lakes of Kashmir.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nundkol_and_Gangabal_Lakes_of_Kashmir.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Rohit Sharma",
+  "query": "alpine lake"
+ },
+ "mountain-huts": {
+  "title": "File:Lukmanierpass, Passo del Lucomagno. 20-09-2022. (actm.) 26.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lukmanierpass,_Passo_del_Lucomagno._20-09-2022._(actm.)_26.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Agnes Monkelbaan",
+  "query": "mountain hut"
+ },
+ "country-farms": {
+  "title": "File:Vineyard - Tiagua.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Vineyard_-_Tiagua.JPG",
+  "license": "CC BY-SA 3.0",
+  "author": "H. Zell",
+  "query": "vineyard farmhouse"
+ },
+ "country-cycling": {
+  "title": "File:Mathieu Burgaudeau during time trial training of Itzulia Basque Country race - stage 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mathieu_Burgaudeau_during_time_trial_training_of_Itzulia_Basque_Country_race_-_stage_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Hugo LUC",
+  "query": "cycling country road"
+ },
+ "forest-trails": {
+  "title": "File:Bamboo-Lined Forest Trail in Tadoba Andhari National Park.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bamboo-Lined_Forest_Trail_in_Tadoba_Andhari_National_Park.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Rohit Sharma",
+  "query": "forest trail"
+ },
+ "forest-cabins": {
+  "title": "File:Wood County Historical Center Log Cabin.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wood_County_Historical_Center_Log_Cabin.jpg",
+  "license": "CC BY 4.0",
+  "author": "Mbrickn",
+  "query": "log cabin woods"
+ },
+ "forest-wildlife": {
+  "title": "File:014 Wild Red Deer Switzerland Photo by Giles Laurent.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:014_Wild_Red_Deer_Switzerland_Photo_by_Giles_Laurent.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Giles Laurent",
+  "query": "deer forest"
+ },
+ "tropical-islands": {
+  "title": "File:Havelock Island, Sandy lagoon, Andaman Islands.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Havelock_Island,_Sandy_lagoon,_Andaman_Islands.jpg",
+  "license": "CC BY 4.0",
+  "author": "Vyacheslav Argenberg",
+  "query": "tropical island lagoon"
+ },
+ "remote-wilderness": {
+  "title": "File:Sofia Massif and Sofia Glacier, Karachay-Cherkessia, Caucasus Mountains.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sofia_Massif_and_Sofia_Glacier,_Karachay-Cherkessia,_Caucasus_Mountains.jpg",
+  "license": "CC BY 4.0",
+  "author": "Vyacheslav Argenberg",
+  "query": "wilderness mountains snow"
+ },
+ "remote-islands": {
+  "title": "File:Eldfell, Heimaey, Islas Vestman, Suðurland, Islandia, 2014-08-17, DD 069.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Eldfell,_Heimaey,_Islas_Vestman,_Su%C3%B0urland,_Islandia,_2014-08-17,_DD_069.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Diego Delso",
+  "query": "remote island cliffs"
+ },
+ "remote-desert": {
+  "title": "File:Hidden Vlei Dune and Wind.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hidden_Vlei_Dune_and_Wind.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Daniel Kraft",
+  "query": "desert dunes sky"
+ },
+ "int-food": {
+  "title": "File:20090726 Birds on stick Shanghai Qibao Imgp1996.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20090726_Birds_on_stick_Shanghai_Qibao_Imgp1996.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Jakub Hałun",
+  "query": "street food dishes"
+ },
+ "int-art": {
+  "title": "File:Art Gallery of Alberta, Edmonton, Alberta, 2026-09-27.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Art_Gallery_of_Alberta,_Edmonton,_Alberta,_2026-09-27.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Chris Woodrich",
+  "query": "art gallery paintings"
+ },
+ "int-history": {
+  "title": "File:Temple of the Emerald Buddha.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Temple_of_the_Emerald_Buddha.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Nawit science",
+  "query": "ancient temple"
+ },
+ "int-culture": {
+  "title": "File:Dinagyang Festival 2024-28.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dinagyang_Festival_2024-28.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Jumzchino",
+  "query": "cultural festival"
+ },
+ "int-outdoor": {
+  "title": "File:Nature-clouds-hiking-outdoors (24326538455).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nature-clouds-hiking-outdoors_(24326538455).jpg",
+  "license": "CC0",
+  "author": "www.Pixel.la Free Stock Photos",
+  "query": "hiking outdoors"
+ },
+ "int-adventure": {
+  "title": "File:Pico Bolívar, Sierra Nevada, Venezuela.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Pico_Bol%C3%ADvar,_Sierra_Nevada,_Venezuela.JPG",
+  "license": "CC BY-SA 3.0",
+  "author": "Wilfredo Rodríguez (Wilfredor)",
+  "query": "climber rock face"
+ },
+ "int-relaxation": {
+  "title": "File:People in hammocks at the beach of the Holbox Island, Mexico.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:People_in_hammocks_at_the_beach_of_the_Holbox_Island,_Mexico.jpg",
+  "license": "CC BY-SA 2.0",
+  "author": "Bruno Rijsman",
+  "query": "hammock beach"
+ },
+ "int-photography": {
+  "title": "File:Autumn landscape near Gullesfjordbotn, Hinnøya, 2010 September.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Autumn_landscape_near_Gullesfjordbotn,_Hinn%C3%B8ya,_2010_September.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Ximonic (Simo Räsänen)",
+  "query": "photographer landscape"
+ },
+ "int-music": {
+  "title": "File:Moving Sound Bardentreffen 15 3649.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Moving_Sound_Bardentreffen_15_3649.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Rs-foto",
+  "query": "live concert stage"
+ },
+ "int-hidden": {
+  "title": "File:DFC 1260 Quiet residential alley lined with small homes laundry drying in the sun and everyday clutter tucked along the sidewalk.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:DFC_1260_Quiet_residential_alley_lined_with_small_homes_laundry_drying_in_the_sun_and_everyday_clutter_tucked_along_the_sidewalk.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "PattayaPatrol",
+  "query": "quiet alley town"
+ },
+ "d-oaxaca": {
+  "title": "File:Tlacolula Market 230122 62.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tlacolula_Market_230122_62.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Bluerasberry",
+  "query": "Oaxaca market"
+ },
+ "d-kyoto": {
+  "title": "File:Yasaka-dori early morning with street lanterns and the Tower of Yasaka (Hokan-ji Temple), Kyoto, Japan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yasaka-dori_early_morning_with_street_lanterns_and_the_Tower_of_Yasaka_(Hokan-ji_Temple),_Kyoto,_Japan.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Basile Morin",
+  "query": "Kyoto temple street"
+ },
+ "d-dolomites": {
+  "title": "File:Puez peaks from Odla de Valdusa.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Puez_peaks_from_Odla_de_Valdusa.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "This Photo was taken by Wolfgang Moroder.  \n\nFeel free to use my photos, but please mention me as the author and send me",
+  "query": "Dolomites peaks"
+ },
+ "d-hoian": {
+  "title": "File:Hội An, Museum of Trade Ceramics, 2020-01 CN-02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Museum_of_Trade_Ceramics,_2020-01_CN-02.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Steffen Schmitz (more photos)",
+  "query": "Hoi An lanterns"
+ },
+ "d-amalfi": {
+  "title": "File:View of Positano.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:View_of_Positano.jpg",
+  "license": "CC BY 4.0",
+  "author": "Alexis Lours",
+  "query": "Positano"
+ },
+ "d-cdmx": {
+  "title": "File:Reforma buildings1704.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Reforma_buildings1704.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Carlos Valenzuela",
+  "query": "Mexico City Reforma"
+ },
+ "d-tuscany": {
+  "title": "File:View of the Tuscan Hills from the San Gimignano.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:View_of_the_Tuscan_Hills_from_the_San_Gimignano.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Livioandronico2013",
+  "query": "Tuscany hills"
+ },
+ "d-lofoten": {
+  "title": "File:Cirrus front over Austnesfjorden, Austvågøya, Lofoten, Norway, 2015 April.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cirrus_front_over_Austnesfjorden,_Austv%C3%A5g%C3%B8ya,_Lofoten,_Norway,_2015_April.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Ximonic (Simo Räsänen)",
+  "query": "Lofoten fjord"
+ },
+ "d-sicily": {
+  "title": "File:Taormina BW 2025-04-27 10-10-49.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Taormina_BW_2025-04-27_10-10-49.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Berthold Werner",
+  "query": "Sicily town"
+ },
+ "cl-cool": {
+  "title": "File:Misty Mountains 2 - Flickr - Stiller Beobachter.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Misty_Mountains_2_-_Flickr_-_Stiller_Beobachter.jpg",
+  "license": "CC BY 2.0",
+  "author": "Stiller Beobachter from Ansbach, Germany",
+  "query": "misty mountains autumn"
+ },
+ "cl-tropical": {
+  "title": "File:Koh Mak (island), Thailand, Palm trees on the beach.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Koh_Mak_(island),_Thailand,_Palm_trees_on_the_beach.jpg",
+  "license": "CC BY 4.0",
+  "author": "Vyacheslav Argenberg",
+  "query": "palm trees tropical beach"
+ },
+ "int-social": {
+  "title": "File:Family eating meal.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Family_eating_meal.jpg",
+  "license": "Public domain",
+  "author": "National Cancer Institute",
+  "query": "friends dining together"
+ },
+ "d-lisbon": {
+  "title": "File:View of Lisbon and Tejo - 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:View_of_Lisbon_and_Tejo_-_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "NorbertNagel",
+  "query": "Lisbon"
+ },
+ "cl-warm": {
+  "title": "File:Sunshine Day (207198569).jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sunshine_Day_(207198569).jpeg",
+  "license": "CC BY 3.0",
+  "author": "Maksim Safiullin",
+  "query": "summer beach sunshine"
+ },
+ "cl-mild": {
+  "title": "File:Bonn, Breite Straße -- 2020 -- 6495.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bonn,_Breite_Stra%C3%9Fe_--_2020_--_6495.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Dietmar Rabich",
+  "query": "spring blossom town"
+ },
+ "history-traditions": {
+  "title": "File:Dinagyang Festival 2024-28.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dinagyang_Festival_2024-28.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Jumzchino",
+  "query": "cultural festival"
+ },
+ "mountain-hikes": {
+  "title": "File:Bergtocht van Gimillan (1805m.) naar Colle Tsa Sètse in Cogne Valley (Italië). Zicht op de omringende alpen 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bergtocht_van_Gimillan_(1805m.)_naar_Colle_Tsa_S%C3%A8tse_in_Cogne_Valley_(Itali%C3%AB)._Zicht_op_de_omringende_alpen_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Dominicus Johannes Bergsma",
+  "query": "alpine mountains peaks"
+ },
+ "country-villages": {
+  "title": "File:Landscape Arnisee-region.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Landscape_Arnisee-region.JPG",
+  "license": "CC BY-SA 2.5",
+  "author": "Simon Koopmann",
+  "query": "mountain village"
+ },
+ "country-spa": {
+  "title": "File:People in hammocks at the beach of the Holbox Island, Mexico.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:People_in_hammocks_at_the_beach_of_the_Holbox_Island,_Mexico.jpg",
+  "license": "CC BY-SA 2.0",
+  "author": "Bruno Rijsman",
+  "query": "hammock beach"
+ },
+ "tropical-jungle": {
+  "title": "File:Bamboo-Lined Forest Trail in Tadoba Andhari National Park.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bamboo-Lined_Forest_Trail_in_Tadoba_Andhari_National_Park.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Rohit Sharma",
+  "query": "forest trail"
+ },
+ "tropical-wellness": {
+  "title": "File:Secluded Cove with Beach near Craig y Gwbert - geograph.org.uk - 7367338.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Secluded_Cove_with_Beach_near_Craig_y_Gwbert_-_geograph.org.uk_-_7367338.jpg",
+  "license": "CC BY-SA 2.0",
+  "author": "Sandy Gerrard",
+  "query": "secluded cove beach"
+ }
+}

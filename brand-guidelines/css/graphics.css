@@ -1,0 +1,95 @@
+/* GRAPHIC LANGUAGE · three devices, used one or two per screen, never all three.
+   1. Modular image framing   2. Digital travel ephemera   3. Topographic contours */
+
+/* 3 · Contours: decorative backdrops. Always behind content, always low contrast. */
+.contour { position: relative; isolation: isolate; }
+.contour::before { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: var(--contour) center / cover no-repeat; opacity: var(--contour-opacity, .22); }
+.contour--on-dark  { --contour: url('../assets/graphics/contour-on-dark.svg'); }
+.contour--on-light { --contour: url('../assets/graphics/contour-on-light.svg'); --contour-opacity: .1; }
+.contour--on-photo { --contour: url('../assets/graphics/contour-on-photo.svg'); --contour-opacity: .35; }
+
+/* 1 · Modular image framing: asymmetric windows on the 12-col grid.
+   Apply .frames to a .grid; each .frame picks a span and an aspect ratio. Radius token = large photographic radius. */
+.frame { position: relative; overflow: hidden; border-radius: var(--radius-lg); background: var(--c-teal); }
+.frame > img, .frame > .frame__fill { width: 100%; height: 100%; object-fit: cover; }
+.frame--tall   { aspect-ratio: 3 / 4; }
+.frame--wide   { aspect-ratio: 16 / 10; }
+.frame--square { aspect-ratio: 1; }
+.frame--pano   { aspect-ratio: 21 / 9; }
+.frame--circle-notch { clip-path: inset(0 round var(--radius-lg)); }
+.frame__caption { position: absolute; inset: auto 0 0 0; padding: var(--space-4); background: var(--scrim-bottom); color: var(--c-ivory); font-size: var(--fs-meta); letter-spacing: var(--ls-meta); }
+
+/* 2 · Ephemera: reference numbers, dates, coordinates set like a boarding pass.
+   Sans, small, tracked, tabular. Never decorative filler: every ephemera line must be real data. */
+.ephemera { font-size: var(--fs-meta); font-weight: var(--fw-semibold); letter-spacing: .1em; text-transform: uppercase; font-variant-numeric: tabular-nums; }
+.ephemera--rule { display: flex; align-items: center; gap: var(--space-3); }
+.ephemera--rule::after { content: ''; flex: 1; border-top: 1px dashed currentColor; opacity: .4; }
+
+/* Route line: dashed path between waypoints (used in maps, trip summaries, transitions) */
+.route-dot { width: 10px; height: 10px; border-radius: var(--radius-full); background: var(--c-green); box-shadow: 0 0 0 2px var(--c-evergreen); }
+
+/* ══════════════════════════════════════════════════════════════════════════
+   REVISION 2 · Graphic language
+   Photography and typography lead. Devices, in order of importance:
+     1. Modular image framing   2. Expressive typography   3. Color blocking
+     4. Digital travel ephemera 5. Adaptive compositions (the AI-native layer)
+   Topographic contours (.contour*) are RESERVED for map views. Never use them as backgrounds,
+   dividers, loaders or hero decoration. Routes and maps appear only where they carry information.
+   ══════════════════════════════════════════════════════════════════════════ */
+
+/* Color blocking: flat brand fields, always paired with a type treatment */
+.block { border-radius: var(--radius-lg); padding: var(--space-5); transition: background-color var(--dur-slow) var(--ease-standard), color var(--dur-slow) var(--ease-standard); }
+.block--evergreen { background: var(--c-evergreen); color: var(--c-ivory); }
+.block--green     { background: var(--c-green);     color: var(--c-teal); }
+.block--seafoam   { background: var(--c-seafoam);   color: var(--c-evergreen); }
+.block--glacier   { background: var(--c-glacier);   color: var(--c-evergreen); }
+.block--teal      { background: var(--c-teal);      color: var(--c-ivory); }
+
+/* Expressive typography */
+.type-xl { font-family: var(--font-serif); font-weight: var(--fw-display, 400); font-size: clamp(3rem, 1.5rem + 6vw, 7rem); line-height: .94; letter-spacing: -.03em; }
+.type-label-caps { font-size: var(--fs-meta); font-weight: var(--fw-semibold); letter-spacing: .12em; text-transform: uppercase; }
+
+/* Adaptive composition: frames take a slot (1 = lead) by rank. Reordering is animated (View Transitions or FLIP, see board.js). */
+.compose { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: repeat(3, var(--compose-row, 148px)); gap: var(--space-3); }
+.compose__frame { position: relative; isolation: isolate; overflow: hidden; padding: 0; border: 0; border-radius: var(--radius-lg); background: var(--c-teal); color: var(--c-ivory); text-align: left; cursor: pointer; font: inherit; }
+.compose__frame > .ph { position: absolute; inset: 0; z-index: -2; }
+.compose__frame::after { content: ''; position: absolute; inset: 0; z-index: -1; background: var(--scrim-bottom); }
+.compose__meta { position: absolute; inset: auto var(--space-4) var(--space-3); display: flex; justify-content: space-between; align-items: flex-end; gap: var(--space-2); }
+.compose__name { font-family: var(--font-serif); font-weight: var(--fw-display, 400); font-size: 1.25rem; line-height: 1.05; letter-spacing: -.01em; }
+.compose__cc { display: block; font-size: var(--fs-meta); opacity: .8; letter-spacing: var(--ls-meta); }
+.compose__frame[data-slot='1'] .compose__name { font-size: clamp(2rem, 1.2rem + 2.6vw, 3.75rem); letter-spacing: -.02em; }
+.compose__frame[data-slot='1'] .compose__meta { inset-inline: var(--space-5); inset-bottom: var(--space-4); }
+.compose__frame:hover .ph { filter: brightness(1.06); }
+.compose__frame[data-slot='1'] { grid-column: 1 / span 3; grid-row: 1 / span 2; cursor: default; }
+.compose__frame[data-slot='2'] { grid-column: 4; grid-row: 1; }
+.compose__frame[data-slot='3'] { grid-column: 4; grid-row: 2; }
+.compose__frame[data-slot='4'] { grid-column: 1 / span 2; grid-row: 3; }
+.compose__frame[data-slot='5'] { grid-column: 3 / span 2; grid-row: 3; }
+@media (max-width: 639.98px) {
+  .compose { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(4, 132px); }
+  .compose__frame[data-slot='1'] { grid-column: 1 / span 2; grid-row: 1 / span 2; }
+  .compose__frame[data-slot='2'] { grid-column: 1; grid-row: 3; } .compose__frame[data-slot='3'] { grid-column: 2; grid-row: 3; }
+  .compose__frame[data-slot='4'] { grid-column: 1; grid-row: 4; } .compose__frame[data-slot='5'] { grid-column: 2; grid-row: 4; }
+}
+/* How the new lead image arrives (all transform/clip only; durations from tokens) */
+.compose__frame.is-in-dissolve > .ph { animation: in-dissolve var(--dur-spatial) var(--ease-standard) both; }
+.compose__frame.is-in-wipe > .ph     { animation: in-wipe var(--dur-spatial) var(--ease-emphasized) both; }
+.compose__frame.is-in-split > .ph    { animation: in-split var(--dur-spatial) var(--ease-emphasized) both; }
+.compose__frame.is-in-rise > .ph     { animation: in-rise var(--dur-spatial) var(--ease-emphasized) both; }
+@keyframes in-dissolve { from { opacity: 0; } to { opacity: 1; } }
+@keyframes in-wipe  { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+@keyframes in-split { from { clip-path: inset(50% 0 50% 0); } to { clip-path: inset(0 0 0 0); } }
+@keyframes in-rise  { from { transform: translateY(8%) scale(1.06); opacity: .0; } to { transform: none; opacity: 1; } }
+.swap-in { animation: swap-in var(--dur-base) var(--ease-decelerate) both; }
+@keyframes swap-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+::view-transition-old(root), ::view-transition-new(root) { animation: none; }
+::view-transition-group(*) { animation-duration: var(--dur-spatial); animation-timing-function: var(--ease-emphasized); }
+
+/* Functional route (itinerary day, travel time between stops). No decoration. */
+.route { display: grid; }
+.route__stop { position: relative; display: grid; grid-template-columns: 20px minmax(0, 1fr) auto; gap: var(--space-3); padding-bottom: var(--space-5); }
+.route__stop::before { content: ''; position: absolute; left: 9px; top: 20px; bottom: -2px; border-left: 2px dashed var(--border-control); }
+.route__stop:last-child { padding-bottom: 0; } .route__stop:last-child::before { display: none; }
+.route__dot { width: 12px; height: 12px; margin: 5px 0 0 4px; border-radius: var(--radius-full); background: var(--surface-raised); box-shadow: 0 0 0 2px var(--border-strong); }
+.route__stop[data-kind='lodging'] .route__dot { background: var(--border-strong); }
+.route__leg { grid-column: 2 / -1; margin-top: var(--space-2); }

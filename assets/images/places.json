@@ -1,0 +1,338 @@
+{
+ "berlin-hero": {
+  "title": "File:Brandenburg Gate Quadriga at Night.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Brandenburg_Gate_Quadriga_at_Night.jpg",
+  "license": "CC BY-SA 2.5",
+  "author": "\u05d0 (Aleph)\n\nCreator: Johann Gottfried Schadow",
+  "query": "Berlin Brandenburg Gate"
+ },
+ "berlin-arch": {
+  "title": "File:Berlin Museumsinsel Fernsehturm.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Berlin_Museumsinsel_Fernsehturm.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Thomas Wolf, www.foto-tw.de",
+  "query": "Berlin Museum Island"
+ },
+ "berlin-night": {
+  "title": "File:Oberbaumbr\u00fccke, Berlin, 170331, ako.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Oberbaumbr%C3%BCcke,_Berlin,_170331,_ako.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Ansgar Koreng",
+  "query": "Oberbaumbr\u00fccke Berlin night"
+ },
+ "ubud-hero": {
+  "title": "File:Rice terraces, Bali.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rice_terraces,_Bali.jpg",
+  "license": "CC BY 4.0",
+  "author": "Vyacheslav Argenberg",
+  "query": "Tegallalang rice terraces Ubud"
+ },
+ "ubud-temple": {
+  "title": "File:Bedulu village, Yeh Pulu temple, Bali, 20220824 1030 0633.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bedulu_village,_Yeh_Pulu_temple,_Bali,_20220824_1030_0633.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Jakub Ha\u0142un",
+  "query": "Ubud temple Bali"
+ },
+ "marrakech-hero": {
+  "title": "File:Marrakesh hammam DSCF9845.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Marrakesh_hammam_DSCF9845.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Robert Prazeres",
+  "query": "Marrakech medina Jemaa el-Fnaa"
+ },
+ "marrakech-arch": {
+  "title": "File:Bahia palace celing 1205.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bahia_palace_celing_1205.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "C messier",
+  "query": "Marrakech Bahia Palace"
+ },
+ "marrakech-souk": {
+  "title": "File:Oriental hanging lanterns. Souk Haddadine, Marrakech Medina (\u0633\u0648\u0642 \u0627\u0644\u062d\u062f\u0627\u062f\u064a\u0646 \u0645\u0631\u0627\u0643\u0634).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Oriental_hanging_lanterns._Souk_Haddadine,_Marrakech_Medina_(%D8%B3%D9%88%D9%82_%D8%A7%D9%84%D8%AD%D8%AF%D8%A7%D8%AF%D9%8A%D9%86_%D9%85%D8%B1%D8%A7%D9%83%D8%B4).jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Petar Milo\u0161evi\u0107",
+  "query": "Marrakech souk"
+ },
+ "copenhagen-arch": {
+  "title": "File:Copenhagen Opera House 2014 05.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Copenhagen_Opera_House_2014_05.jpg",
+  "license": "CC BY 4.0",
+  "author": "Julian Herzog (Website)",
+  "query": "Copenhagen Opera House"
+ },
+ "copenhagen-bikes": {
+  "title": "File:2018 - Magstr\u00e6de street in evening.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2018_-_Magstr%C3%A6de_street_in_evening.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Moahim",
+  "query": "Copenhagen bicycles street"
+ },
+ "lisbon-arch": {
+  "title": "File:House fronts with azulejos, Lisbon - 49721494212.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:House_fronts_with_azulejos,_Lisbon_-_49721494212.jpg",
+  "license": "CC BY 2.0",
+  "author": "Sonse",
+  "query": "Lisbon azulejo facade"
+ },
+ "lisbon-coast": {
+  "title": "File:Sea coast in Cascais, Portugal, 20250606 1746 0379.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sea_coast_in_Cascais,_Portugal,_20250606_1746_0379.jpg",
+  "license": "CC BY 4.0",
+  "author": "Jakub Ha\u0142un",
+  "query": "Cascais Portugal coast"
+ },
+ "oaxaca-food": {
+  "title": "File:Tlacolula Market 230122 62.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tlacolula_Market_230122_62.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Bluerasberry",
+  "query": "Oaxaca market mercado"
+ },
+ "kyoto-street": {
+  "title": "File:Wooden and bamboo facades of dwellings with sudare in a cobbled street of Gion, perspective effect with vanishing point, Kyoto, Japan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wooden_and_bamboo_facades_of_dwellings_with_sudare_in_a_cobbled_street_of_Gion,_perspective_effect_with_vanishing_point,_Kyoto,_Japan.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Unknown",
+  "query": "Kyoto Gion street"
+ },
+ "kyoto-nature": {
+  "title": "File:Bamboo Forest, Arashiyama, Kyoto, Japan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bamboo_Forest,_Arashiyama,_Kyoto,_Japan.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Basile Morin",
+  "query": "Arashiyama bamboo grove"
+ },
+ "dolomites-lake": {
+  "title": "File:Lago di Braies South Tyrol 3.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lago_di_Braies_South_Tyrol_3.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "kallerna",
+  "query": "Lago di Braies"
+ },
+ "dolomites-village": {
+  "title": "File:Zinch Rungadic Gherd\u00ebina.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zinch_Rungadic_Gherd%C3%ABina.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "This Photo was taken by Wolfgang Moroder.  \n\nFeel free to use my photos, but please mention me as the author and send me",
+  "query": "Val Gardena village"
+ },
+ "amalfi-town": {
+  "title": "File:Atrani (Costiera Amalfitana, 23-8-2011).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Atrani_(Costiera_Amalfitana,_23-8-2011).jpg",
+  "license": "CC BY 3.0",
+  "author": "Paolo Costa Baldi",
+  "query": "Atrani Amalfi coast"
+ },
+ "amalfi-ravello": {
+  "title": "File:Ravello Villa Rufolo.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Ravello_Villa_Rufolo.JPG",
+  "license": "CC BY-SA 3.0",
+  "author": "Istv\u00e1nka",
+  "query": "Ravello Villa Rufolo"
+ },
+ "cdmx-arch": {
+  "title": "File:Palacio de Bellas Artes, M\u00e9xico D.F., M\u00e9xico, 2013-10-13, DD 40.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Palacio_de_Bellas_Artes,_M%C3%A9xico_D.F.,_M%C3%A9xico,_2013-10-13,_DD_40.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Diego Delso",
+  "query": "Palacio de Bellas Artes Mexico City"
+ },
+ "cdmx-neighborhood": {
+  "title": "File:CoyoacanLetters.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:CoyoacanLetters.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Carlos Valenzuela",
+  "query": "Coyoac\u00e1n Mexico City"
+ },
+ "tuscany-town": {
+  "title": "File:The Towers of San Gimignano at Sunset from the Rocca of Montestaffoli.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Towers_of_San_Gimignano_at_Sunset_from_the_Rocca_of_Montestaffoli.jpg",
+  "license": "CC0",
+  "author": "Julian Lupyan",
+  "query": "San Gimignano"
+ },
+ "tuscany-land": {
+  "title": "File:Wle 2023 - val d'orcia 3 - Rotoballe.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wle_2023_-_val_d%27orcia_3_-_Rotoballe.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Anna.Massini",
+  "query": "Val d'Orcia Tuscany"
+ },
+ "lofoten-village": {
+  "title": "File:Reine i Lofoten LC0148.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Reine_i_Lofoten_LC0148.jpg",
+  "license": "CC BY-SA 2.0 de",
+  "author": "J\u00f6rg Hempel",
+  "query": "Reine Lofoten"
+ },
+ "lofoten-beach": {
+  "title": "File:Haukland Beach view.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Haukland_Beach_view.jpg",
+  "license": "CC BY-SA 2.0",
+  "author": "Michele Agostini",
+  "query": "Haukland beach Lofoten"
+ },
+ "sicily-arch": {
+  "title": "File:Lungomare di Levante Ortigia. Syracuse, Italy.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lungomare_di_Levante_Ortigia._Syracuse,_Italy.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "\u0412\u0432\u043b\u0430\u0441\u0435\u043d\u043a\u043e",
+  "query": "Ortigia Syracuse"
+ },
+ "sicily-coast": {
+  "title": "File:Cefal\u00f9 BW 2025-05-01 11-12-27.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cefal%C3%B9_BW_2025-05-01_11-12-27.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Berthold Werner",
+  "query": "Cefal\u00f9 Sicily"
+ },
+ "copenhagen-hero": {
+  "title": "File:Nyhavn Copenhagen (248870639).jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nyhavn_Copenhagen_(248870639).jpeg",
+  "license": "CC BY-SA 3.0",
+  "author": "Hanlu Cao",
+  "query": "Nyhavn Copenhagen colorful houses boats"
+ },
+ "oaxaca-arch": {
+  "title": "File:Oaxaca cathedral side view.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Oaxaca_cathedral_side_view.jpg",
+  "license": "CC BY-SA 2.0",
+  "author": "Moody 75 from Phoenix, AZ (currently)",
+  "query": "Oaxaca Cathedral zocalo"
+ },
+ "ubud-forest": {
+  "title": "File:Campuhan ridge walk Ubud Bali 20120827b.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Campuhan_ridge_walk_Ubud_Bali_20120827b.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Tigerente",
+  "query": "Campuhan Ridge Walk Ubud"
+ },
+ "hoian-market": {
+  "title": "File:Hoi An Central Market (15242392187).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hoi_An_Central_Market_(15242392187).jpg",
+  "license": "CC0",
+  "author": "Gary Todd from Xinzheng, China",
+  "query": "Hoi An Central Market Vietnam"
+ },
+ "lisbon-tram": {
+  "title": "File:Tram Line 28 in Alfama (50662582522).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tram_Line_28_in_Alfama_(50662582522).jpg",
+  "license": "CC BY 2.0",
+  "author": "Sonse",
+  "query": "Lisbon tram 28 Alfama"
+ },
+ "lisbon-market": {
+  "title": "File:Mercado da Ribeira, Time Out Market, Lisbon.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mercado_da_Ribeira,_Time_Out_Market,_Lisbon.jpg",
+  "license": "CC BY 2.0",
+  "author": "Sonse",
+  "query": "Time Out Market Lisbon Mercado da Ribeira"
+ },
+ "lisbon-night": {
+  "title": "File:Lisbon - Cais de Sodre (52909498382).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lisbon_-_Cais_de_Sodre_(52909498382).jpg",
+  "license": "Public domain",
+  "author": "Anthony Brass",
+  "query": "Pink Street Cais do Sodr\u00e9 Lisbon"
+ },
+ "lisbon-viewpoint": {
+  "title": "File:View from Miradouro de Santa Luzia over Alfama, Lisbon (54734717169).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:View_from_Miradouro_de_Santa_Luzia_over_Alfama,_Lisbon_(54734717169).jpg",
+  "license": "CC BY 4.0",
+  "author": "Dale Cruse - 10M views from San Francisco, CA, USA",
+  "query": "Miradouro Lisbon view rooftops Tagus"
+ },
+ "lisbon-belem": {
+  "title": "File:Torre de Bel\u00e9m and wooden bridge - landscape view - Lisbon - 2026-05-14.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Torre_de_Bel%C3%A9m_and_wooden_bridge_-_landscape_view_-_Lisbon_-_2026-05-14.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Norbert Nagel",
+  "query": "Bel\u00e9m Tower Lisbon"
+ },
+ "lisbon-lx": {
+  "title": "File:LX Factory Lisbon (44353483285).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:LX_Factory_Lisbon_(44353483285).jpg",
+  "license": "CC BY 2.0",
+  "author": "TJ DeGroat from San Francisco, CA, Los estados unidos",
+  "query": "LX Factory Lisbon"
+ },
+ "lisbon-alfama": {
+  "title": "File:Alfama, Lisbon (DSC03367).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alfama,_Lisbon_(DSC03367).jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Matti Blume",
+  "query": "Alfama Lisbon street"
+ },
+ "lisbon-beach": {
+  "title": "File:Caparica December 2012-4.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Caparica_December_2012-4.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Alvesgaspar",
+  "query": "Costa da Caparica beach"
+ },
+ "lisbon-sintra": {
+  "title": "File:Sintra Portugal Pal\u00e1cio da Pena-01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sintra_Portugal_Pal%C3%A1cio_da_Pena-01.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "CEphoto, Uwe Aranas",
+  "query": "Pena Palace Sintra"
+ },
+ "lisbon-pastry": {
+  "title": "File:Funchal (Madeira, Portugal), Rua Dr. Fern\u00e3o de Ornelas, Nata 7 - Fern\u00e3o Ornelas -- 2025 -- 1205.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Funchal_(Madeira,_Portugal),_Rua_Dr._Fern%C3%A3o_de_Ornelas,_Nata_7_-_Fern%C3%A3o_Ornelas_--_2025_--_1205.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Dietmar Rabich",
+  "query": "Past\u00e9is de nata"
+ },
+ "oaxaca-hierve": {
+  "title": "File:Paisaje desde Hierve el agua, Oaxaca, M\u00e9xico.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Paisaje_desde_Hierve_el_agua,_Oaxaca,_M%C3%A9xico.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Nataly G\u00f3mez G\u00f3mez",
+  "query": "Hierve el Agua Oaxaca"
+ },
+ "oaxaca-zocalo": {
+  "title": "File:Oaxaca de Ju\u00e1rez, Z\u00f3calo 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Oaxaca_de_Ju%C3%A1rez,_Z%C3%B3calo_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "LBM1948",
+  "query": "Oaxaca Z\u00f3calo plaza"
+ },
+ "lisbon-maat": {
+  "title": "File:Visitors on the MAAT rooftop, 2026-06-13 - IMG 3271.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Visitors_on_the_MAAT_rooftop,_2026-06-13_-_IMG_3271.jpg",
+  "license": "CC BY 4.0",
+  "author": "Jppico",
+  "query": "MAAT Lisbon rooftop visitors"
+ },
+ "oaxaca-mezcal": {
+  "title": "File:Mezcal bottles .jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mezcal_bottles_.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "ProtoplasmaKid",
+  "query": "mezcal bottles Oaxaca bar"
+ },
+ "oaxaca-textile": {
+  "title": "File:Codice and Zapotec Diamond tapetes by Isaac V\u00e1squez Garc\u00eda, Teotitlan del Valle.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Codice_and_Zapotec_Diamond_tapetes_by_Isaac_V%C3%A1squez_Garc%C3%ADa,_Teotitlan_del_Valle.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Unknown",
+  "query": "Zapotec rug Teotitl\u00e1n del Valle"
+ },
+ "oaxaca-ruins": {
+  "title": "File:Gran Plaza Monte Alb\u00e1n.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Gran_Plaza_Monte_Alb%C3%A1n.JPG",
+  "license": "CC BY-SA 3.0",
+  "author": "DavidConFran",
+  "query": "Monte Alb\u00e1n Gran Plaza"
+ },
+ "lisbon-gulbenkian": {
+  "title": "File:Regata sul Canal Grande (c.1777) - Francesco Guardi - Calouste Gulbenkian Museum, Lisbona Inv. 391.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Regata_sul_Canal_Grande_(c.1777)_-_Francesco_Guardi_-_Calouste_Gulbenkian_Museum,_Lisbona_Inv._391.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Didier Descouens",
+  "query": "Gulbenkian Museum Lisbon"
+ }
+}

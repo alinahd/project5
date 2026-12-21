@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tripadvisor Redesign — Alinah Danish</title>
+  <meta name="description" content="Tripadvisor, reimagined: say what kind of trip you want and get a plan you can change by asking. Product, brand guidelines and marketing site. A concept project by Alinah Danish." />
+  <meta property="og:title" content="Tripadvisor Redesign — Alinah Danish" />
+  <meta property="og:description" content="Say what kind of trip you want. Get a plan you can change by asking." />
+  <meta property="og:image" content="https://alinahd.github.io/tripadvisorredesign/marketing/img/d-lisbon.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300..700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet" />
+  <style>
+/* Same system as the other project pages: black page, Public Sans, section rail on the right,
+   large part titles with a small accent label. Accent: Tripadvisor Green. */
+:root{
+  --ink:#f2f2f2; --bright:#fff; --muted:#929292; --bg:#000;
+  --accent:#37e59d; --line:#242424; --panel:#0f0f0f;
+  --edge:clamp(20px,5vw,96px); --g:clamp(16px,2.15vw,32px);
+  --title:clamp(44px,5.6vw,80px); --part:clamp(40px,4.4vw,64px);
+  --concept:clamp(16px,1.18vw,17px); --concept-heading:clamp(28px,2.05vw,30px);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;background:var(--bg)}
+body{font-family:"Public Sans",-apple-system,BlinkMacSystemFont,sans-serif;font-size:16px;line-height:1.5;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+[id]{scroll-margin-top:32px}
+.page-pad{padding-inline:var(--edge)}
+
+.header-section{padding:40px var(--g);display:grid;grid-template-columns:1fr auto;gap:64px;align-items:start}
+.brand a{font-size:17px;font-weight:500;letter-spacing:-.015em;line-height:1.2;text-decoration:none}
+.nav-group a{font-size:14px;font-weight:450;text-decoration:none;letter-spacing:-.006em;transition:color .2s}
+.nav-group a:hover{color:var(--muted)}
+
+.toc{position:fixed;z-index:900;right:max(6px,calc(var(--g) - 18px));top:50%;transform:translateY(-50%);padding:10px;width:50px}
+.toc ol{list-style:none}
+.toc a{display:flex;flex-direction:row-reverse;justify-content:flex-start;align-items:center;gap:14px;height:18px;text-decoration:none;font-size:13px;line-height:1;white-space:nowrap;color:var(--muted)}
+.toc .tick{flex:none;width:16px;height:2px;background:#5a5a5a;transition:width .15s,background-color .15s}
+.toc .label{display:none}
+.toc a:hover .tick,.toc a:focus-visible .tick{background:var(--ink)}
+.toc a[aria-current] .tick{width:28px;background:var(--accent)}
+.toc a[aria-current]{color:var(--bright)}
+.toc:hover,.toc:focus-within{width:auto;background:var(--bg);padding-left:24px}
+.toc:hover .label,.toc:focus-within .label{display:inline}
+.toc a:hover,.toc a:focus-visible{color:var(--bright)}
+
+h1{font-size:var(--title);font-weight:400;line-height:1;letter-spacing:-.02em;color:var(--bright)}
+h2,h3{font-size:var(--concept-heading);font-weight:400;line-height:1.1;color:var(--bright);letter-spacing:-.02em}
+
+.opening{padding-bottom:24px}
+.op-row{display:grid;grid-template-columns:minmax(0,342fr) minmax(0,86fr) minmax(0,204fr) minmax(0,70fr) minmax(0,374fr) minmax(0,26fr);align-items:start;padding-top:8px}
+.opening h1{grid-column:1;margin-left:-.012em;font-size:clamp(40px,5vw,76px);text-wrap:balance}
+.op-credit{margin-top:14px;font-size:14px;color:var(--muted);max-width:16em}
+.op-info{grid-column:3;padding-top:8px;font-size:14px;line-height:1.45}
+.op-info div{display:grid;grid-template-columns:76px minmax(0,1fr);column-gap:10px}
+.op-info div+div{margin-top:8px}
+.op-info dt{color:var(--muted)}
+.op-info dd{margin:0}
+.op-desc{grid-column:5;padding-top:8px;font-size:clamp(16px,1.25vw,19px);line-height:1.5}
+.op-desc p{text-wrap:pretty}
+.op-jumps{margin-top:1em;display:flex;gap:28px;flex-wrap:wrap;font-size:15px}
+.op-jumps a{color:var(--accent);text-decoration:none}
+.op-jumps a:hover{text-decoration:underline;text-underline-offset:3px}
+.hero{margin-top:clamp(28px,3vw,44px);position:relative;border-radius:20px;overflow:hidden;aspect-ratio:1.9/1;max-height:72vh;background:#0c1f1c}
+.hero img{width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(21,47,47,.78),rgba(21,47,47,0) 55%)}
+.hero b{position:absolute;z-index:2;left:clamp(20px,3.5vw,56px);bottom:clamp(20px,3vw,48px);right:20px;font-family:"Source Serif 4",Georgia,serif;font-weight:500;font-size:clamp(38px,7vw,112px);line-height:.95;letter-spacing:-.035em;color:#fff}
+.hero b em{font-style:normal;color:var(--accent)}
+.cap{margin-top:12px;font-size:13px;color:var(--muted)}
+
+.part{margin-top:clamp(112px,12vw,200px)}
+.part-n{font-size:13px;letter-spacing:.02em;color:var(--accent)}
+.part h2{margin-top:10px;font-size:var(--part);line-height:1;letter-spacing:-.025em}
+.part-split{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--g);align-items:start}
+.part-title{grid-column:1/8}
+.part-text{grid-column:8/13;max-width:30em;font-size:var(--concept);line-height:1.55;padding-top:calc(29.5px + var(--part)*.1367 - var(--concept)*.4117)}
+.part-text p{text-wrap:pretty}
+.part-text p+p{margin-top:1em}
+
+.ideas{margin-top:clamp(48px,5.5vw,88px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:clamp(24px,3vw,48px);row-gap:40px}
+.ideas.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.idea{border-top:1px solid var(--line);padding-top:18px}
+.idea .n{display:block;font-size:13px;color:var(--accent);margin-bottom:8px}
+.idea h3{font-size:clamp(20px,1.6vw,24px)}
+.idea p{margin-top:12px;font-size:var(--concept);line-height:1.6;color:#cfcfcf;text-wrap:pretty}
+
+/* screens */
+.shots{margin-top:clamp(48px,5.5vw,88px);display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:var(--g)}
+.shot{grid-column:span 2}
+.shot.w{grid-column:span 3}
+.shot img{width:100%;border-radius:12px;border:1px solid var(--line);background:var(--panel)}
+.shot figcaption{margin-top:12px;font-size:14px;color:var(--muted);line-height:1.45}
+.shot figcaption b{display:block;font-weight:450;color:var(--ink);margin-bottom:2px}
+.shot .n{color:var(--accent);margin-right:8px;font-size:13px}
+
+/* brand */
+.sys{margin-top:clamp(48px,5.5vw,88px);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--g)}
+.sw{grid-column:1/-1;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:var(--g)}
+.sw div{border-radius:14px;aspect-ratio:1/1.1;padding:14px;display:flex;flex-direction:column;justify-content:flex-end;font-size:12px;line-height:1.4;border:1px solid var(--line)}
+.sw b{font-weight:500;font-size:15px}
+.tcard,.pcard{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:clamp(20px,2.4vw,32px)}
+.tcard{grid-column:span 6}
+.tcard .big{font-size:clamp(56px,7vw,104px);line-height:1;letter-spacing:-.035em;color:var(--bright)}
+.tcard .big.s{font-family:"Source Serif 4",Georgia,serif;font-weight:500}
+.tcard .big.i{font-weight:600}
+.tcard h3{margin-top:14px;font-size:18px}
+.tcard p{margin-top:4px;font-size:14px;color:var(--muted)}
+.pcard{grid-column:span 4}
+.pcard h3{font-size:18px}
+.pcard p{margin-top:6px;font-size:14px;color:var(--muted)}
+.logos{grid-column:1/-1;display:flex;align-items:center;gap:var(--g);background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px clamp(20px,2.4vw,32px)}
+.logos img{width:64px;height:64px;border-radius:14px}
+.logos p{font-size:var(--concept);color:#cfcfcf;max-width:34em}
+
+/* link rows */
+.links{margin-top:clamp(40px,4.5vw,72px)}
+.row{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--g);align-items:center;padding:22px 0;border-top:1px solid var(--line);text-decoration:none;transition:padding .25s}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row .k{grid-column:1/2;font-size:13px;color:var(--accent)}
+.row img{grid-column:2/4;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
+.row h3{grid-column:4/8;font-size:clamp(26px,2.6vw,38px);letter-spacing:-.025em}
+.row p{grid-column:8/12;font-size:var(--concept);color:var(--muted)}
+.row .go{grid-column:12;justify-self:end;font-size:22px;transition:transform .25s,color .25s}
+.row:hover{padding-left:12px}
+.row:hover .go{transform:translateX(6px);color:var(--accent)}
+.row[aria-disabled=true]{opacity:.45;pointer-events:none}
+
+.quote{margin-top:clamp(48px,5.5vw,88px);max-width:20em;font-family:"Source Serif 4",Georgia,serif;font-weight:500;font-size:clamp(30px,3.6vw,52px);line-height:1.08;letter-spacing:-.025em;color:var(--bright)}
+.quote em{font-style:normal;color:var(--accent)}
+
+footer.end{margin-top:clamp(112px,12vw,200px);padding-block:32px 48px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px;color:var(--muted)}
+
+@media(max-width:1180px){.op-info div{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){
+  .op-row{grid-template-columns:minmax(0,1fr);row-gap:24px}
+  .opening h1,.op-info,.op-desc{grid-column:1;padding-top:0}
+  .op-info{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px var(--g)}
+  .op-info div+div{margin-top:0}
+  .hero{aspect-ratio:4/3}
+  .part-split{display:block}.part-text{padding-top:24px}
+  .ideas,.ideas.three{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .shot,.shot.w{grid-column:span 6}
+  .sw{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .tcard,.pcard{grid-column:1/-1}
+  .row{display:grid;grid-template-columns:96px 1fr 28px;column-gap:16px;row-gap:4px}
+  .row .k{display:none}.row img{grid-column:1;grid-row:1/3}.row h3{grid-column:2;font-size:24px}.row p{grid-column:2;grid-row:2}.row .go{grid-column:3;grid-row:1}
+  .toc{display:none}
+}
+@media(max-width:560px){.ideas,.ideas.three{grid-template-columns:1fr}.sw{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  </style>
+</head>
+<body>
+
+<nav class="toc" id="toc" aria-label="Sections of this project">
+  <ol>
+    <li><a href="#intro"><span class="tick"></span><span class="label">Tripadvisor</span></a></li>
+    <li><a href="#challenge"><span class="tick"></span><span class="label">The Challenge</span></a></li>
+    <li><a href="#product"><span class="tick"></span><span class="label">The Product</span></a></li>
+    <li><a href="#brand"><span class="tick"></span><span class="label">Brand Guidelines</span></a></li>
+    <li><a href="#marketing"><span class="tick"></span><span class="label">Marketing</span></a></li>
+    <li><a href="#final"><span class="tick"></span><span class="label">Explore</span></a></li>
+  </ol>
+</nav>
+
+<header class="header-section">
+  <div class="brand"><a href="index.html">Alinah Danish</a></div>
+  <nav class="nav-group" aria-label="Main"><a href="about.html">About</a></nav>
+</header>
+
+<main id="main">
+
+  <section class="page-pad opening" id="intro">
+    <div class="op-row">
+      <div>
+        <h1>Tripadvisor</h1>
+        <p class="op-credit">A concept redesign. Not affiliated with Tripadvisor.</p>
+      </div>
+      <dl class="op-info">
+        <div><dt>Discipline</dt><dd>Product design, branding</dd></div>
+        <div><dt>Role</dt><dd>Solo: product, brand system, marketing</dd></div>
+        <div><dt>Made</dt><dd>Interactive product, brand guidelines, marketing site</dd></div>
+        <div><dt>Type</dt><dd>Concept project</dd></div>
+      </dl>
+      <div class="op-desc">
+        <p>Tripadvisor, reimagined. You say what kind of trip you want, in your own words, and get a day-by-day plan you can change just by asking. Every change is shown before it happens, and can be undone.</p>
+        <p class="op-jumps"><a href="#final">Open the live work <span aria-hidden="true">&darr;</span></a><a href="#brand">The brand system <span aria-hidden="true">&darr;</span></a></p>
+      </div>
+    </div>
+    <div class="hero">
+      <img src="assets/d-lisbon.jpg" alt="Lisbon's red roofs above the river" width="1600" height="1066" />
+      <b>A few words.<br>A <em>whole</em> trip.</b>
+    </div>
+    <p class="cap">From the marketing site. Photography is credited on each live page.</p>
+  </section>
+
+  <header class="page-pad part part-split" id="challenge">
+    <div class="part-title"><p class="part-n">The challenge</p><h2>Planning a trip shouldn't be a second job.</h2></div>
+    <div class="part-text">
+      <p>Planning today means hundreds of reviews, a dozen open tabs and a list you assemble yourself.</p>
+      <p>The redesign is built for independent travellers, 20 to 40, planning short and mid-length trips, often with a budget and only a vague idea of where to go.</p>
+    </div>
+  </header>
+  <div class="page-pad ideas three">
+    <div class="idea"><span class="n">The idea</span><h3>One sentence in. A plan out.</h3><p>Type what you have: a city, four days, a craving. Get a day-by-day itinerary with times, walks between stops and a rough cost.</p></div>
+    <div class="idea"><span class="n">The trust</span><h3>You approve everything.</h3><p>Ask for "more local food" and you see what would move before anything does. Nothing changes without a yes, and every change can be undone.</p></div>
+    <div class="idea"><span class="n">The honesty</span><h3>Say what's estimated.</h3><p>Prices and times are labelled once, clearly. The product is honest about what it doesn't know.</p></div>
+  </div>
+
+  <header class="page-pad part part-split" id="product">
+    <div class="part-title"><p class="part-n">The product</p><h2>Say it. See it. Decide.</h2></div>
+    <div class="part-text">
+      <p>An interactive prototype of the full flow, from the first sentence to the day-of guidance. It has two modes with one identity: big photography where you dream, and quiet, legible planning where you decide.</p>
+    </div>
+  </header>
+  <div class="page-pad shots">
+    <figure class="shot"><img loading="lazy" src="assets/step-say.jpg" alt="The home screen where you describe your trip" width="1520" height="1140" /><figcaption><b><span class="n">01</span>Say it</b>Type what you have: a city, four days, a craving.</figcaption></figure>
+    <figure class="shot"><img loading="lazy" src="assets/step-pick.jpg" alt="A destination page with one button to build the trip" width="1920" height="1440" /><figcaption><b><span class="n">02</span>Pick the place</b>What you typed opens a page about the place. One button builds the trip.</figcaption></figure>
+    <figure class="shot"><img loading="lazy" src="assets/step-days.jpg" alt="A day-by-day itinerary with times and costs" width="1128" height="846" /><figcaption><b><span class="n">03</span>Get your days</b>Times, walks between stops and what it roughly costs.</figcaption></figure>
+    <figure class="shot w"><img loading="lazy" src="assets/step-change.jpg" alt="Asking for a change and previewing what would move" width="840" height="630" /><figcaption><b><span class="n">04</span>Ask for a change</b>"More local food." You see what would move before anything does.</figcaption></figure>
+    <figure class="shot w"><img loading="lazy" src="assets/step-go.jpg" alt="The day-of view showing what is next and how to get there" width="968" height="726" /><figcaption><b><span class="n">05</span>Go</b>On the day it tells you what's next and how to get there.</figcaption></figure>
+  </div>
+  <div class="page-pad ideas three" style="margin-top:clamp(56px,6vw,96px)">
+    <div class="idea"><span class="n">Feature</span><h3>Begin with a feeling</h3><p>Start from a mood, like "sun, sea and nothing booked", instead of a destination.</p></div>
+    <div class="idea"><span class="n">Feature</span><h3>Travel DNA</h3><p>An optional, couple-of-minutes picture quiz that shapes what comes first. It stays in your browser, and you can edit or delete it.</p></div>
+    <div class="idea"><span class="n">Feature</span><h3>Places you might not have considered</h3><p>Quieter corners and smaller towns, a little off the usual list.</p></div>
+  </div>
+
+  <header class="page-pad part part-split" id="brand">
+    <div class="part-title"><p class="part-n">Brand guidelines</p><h2>Calm, specific, honest.</h2></div>
+    <div class="part-text">
+      <p>The design system is documented in full: strategy, logo, color, typography, grid, photography, iconography, components, motion and applications.</p>
+      <p>The personality is calm, not excited; specific, not salesy; honest about what it doesn't know. The interface changes, it doesn't narrate.</p>
+    </div>
+  </header>
+  <div class="page-pad sys">
+    <div class="sw">
+      <div style="background:#103c35;color:#fff"><b>Evergreen</b>#103C35</div>
+      <div style="background:#37e59d;color:#103c35"><b>Tripadvisor Green</b>#37E59D</div>
+      <div style="background:#f2f7f7;color:#181d1a"><b>Mist</b>#F2F7F7</div>
+      <div style="background:#1f5f7a;color:#fff"><b>Tide Blue</b>#1F5F7A</div>
+      <div style="background:#bdf3d1;color:#103c35"><b>Seafoam</b>#BDF3D1</div>
+      <div style="background:#152f2f;color:#fff"><b>Deep Teal</b>#152F2F</div>
+    </div>
+    <div class="tcard"><div class="big s">Aa</div><h3>Source Serif 4</h3><p>Headings, destination names and activity titles.</p></div>
+    <div class="tcard"><div class="big i">Aa</div><h3>Inter</h3><p>Body, controls, times, prices and labels.</p></div>
+    <div class="pcard"><h3>One owl, one line</h3><p>The logo is an owl drawn as one line: two eyes, a brow that doubles as ears, and a beak made from the space between.</p></div>
+    <div class="pcard"><h3>Green is for one thing</h3><p>Tripadvisor Green is the main action, one per view. It's a fill, never text on a light ground.</p></div>
+    <div class="pcard"><h3>Accessible by rule</h3><p>Body text needs 4.5:1 contrast, and every color pairing in the system lists its measured ratio.</p></div>
+    <div class="logos">
+      <img src="assets/app-icon.svg" alt="Tripadvisor redesign app icon" width="64" height="64" />
+      <p>Two modes, one identity: slower motion and full photographs when you browse; fast, quiet panels with thin borders when you plan.</p>
+    </div>
+  </div>
+
+  <header class="page-pad part part-split" id="marketing">
+    <div class="part-title"><p class="part-n">Marketing</p><h2>A few words. A whole trip.</h2></div>
+    <div class="part-text">
+      <p>A one-page marketing site that explains the product in the product's own voice. It walks through one trip, start to finish, using real screens, then lets you choose what you care about and watch the places reorder.</p>
+    </div>
+  </header>
+  <div class="page-pad ideas three">
+    <div class="idea"><span class="n">Story</span><h3>One trip, start to finish</h3><p>Say it, pick the place, get your days, ask for a change, go.</p></div>
+    <div class="idea"><span class="n">Interaction</span><h3>It rearranges around you</h3><p>Choose Food, Old places, Outdoors or By the sea, and the destinations reorder.</p></div>
+    <div class="idea"><span class="n">Privacy</span><h3>Your Travel DNA</h3><p>Tap the pictures that pull you in. It's optional and stays in your browser.</p></div>
+  </div>
+
+  <header class="page-pad part part-split" id="final">
+    <div class="part-title"><p class="part-n">Explore</p><h2>See it for yourself.</h2></div>
+    <div class="part-text"><p>Everything above is live. Start with the product, then open the brand system and the marketing site.</p></div>
+  </header>
+  <div class="page-pad links">
+    <a class="row" data-link="product" href="#"><span class="k">01</span><img src="assets/step-days.jpg" alt="" loading="lazy" /><h3>Final product</h3><p>The interactive prototype, from first sentence to itinerary.</p><span class="go" aria-hidden="true">&rarr;</span></a>
+    <a class="row" data-link="system" href="#"><span class="k">02</span><img src="assets/d-amalfi.jpg" alt="" loading="lazy" /><h3>Brand guidelines</h3><p>Strategy, logo, color, type, components and motion.</p><span class="go" aria-hidden="true">&rarr;</span></a>
+    <a class="row" data-link="marketing" href="#"><span class="k">03</span><img src="assets/d-lisbon.jpg" alt="" loading="lazy" /><h3>Marketing site</h3><p>"A few words. A whole trip." The launch story.</p><span class="go" aria-hidden="true">&rarr;</span></a>
+  </div>
+
+  <div class="page-pad"><p class="quote">Show, don't explain. The interface changes, <em>it doesn't narrate.</em></p></div>
+
+  <footer class="page-pad end"><span>Tripadvisor redesign, a concept project by Alinah Danish. Prices and times in the prototype are estimates.</span><a href="index.html">Back to all work</a></footer>
+</main>
+
+<script>
+/* ===== Page URLs ===== */
+const LINKS = {
+  product:   "https://alinahd.github.io/tripadvisorredesign/index.html",
+  system:    "https://alinahd.github.io/tripadvisorredesign/brand-guidelines/index.html#intro",
+  marketing: "https://alinahd.github.io/tripadvisorredesign/marketing/index.html#top"
+};
+/* ===================== */
+document.querySelectorAll('[data-link]').forEach(a=>{
+  const u=LINKS[a.dataset.link];
+  if(u){a.href=u;a.target='_blank';a.rel='noopener'}else{a.setAttribute('aria-disabled','true');a.removeAttribute('href')}
+});
+const ids=['intro','challenge','product','brand','marketing','final'];
+const tl=[...document.querySelectorAll('.toc a')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){tl.forEach(a=>{a.getAttribute('href')==='#'+e.target.id?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')})}}),{rootMargin:'-30% 0px -60% 0px'});
+ids.forEach(i=>io.observe(document.getElementById(i)));
+</script>
+</body>
+</html>

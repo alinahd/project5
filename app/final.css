@@ -1,0 +1,100 @@
+/* FINAL OPEN WATER REFINEMENT
+   Loaded last. Serif headings (Source Serif 4), one status per itinerary card,
+   no accent stripes, fewer pills and eyebrows, more open composition. */
+
+:root[data-direction='open-water'] {
+  --font-serif: 'Source Serif 4', 'Iowan Old Style', Georgia, serif;
+  --font-heading: var(--font-serif);
+  --font-display: var(--font-serif);
+  --hd-w: 500;
+  --hd-ls: -.022em;
+  --chip-r: 6px;
+}
+
+/* ---------- headings: Source Serif 4 ---------- */
+.hero h1, .sec h2, .wrap h1, .xin h1, .dhead h1, .dt h3, .dh, .phead h1, .pbody h2,
+.x-name, .x-big, .x-ch h2, .x-tx h3, .x-prac h2, .x-areas h2, .x-pvh h2, .x-pv h3, .x-sth b, .x-weigh h2,
+.ws-dhi h2, .ws-ovh h2, .ws-rh h2, .ws-det h2, .mc h1, .mc h2, .bk h2, .dna h1, .dna h2, .td-n,
+.ac .an, .rv-hd h2 {
+  font-family: var(--font-serif) !important;
+  font-weight: var(--hd-w) !important;
+  letter-spacing: var(--hd-ls) !important;
+  font-optical-sizing: auto;
+}
+.hero h1 { line-height: .98; letter-spacing: -.03em !important; }
+.x-name { line-height: .9; letter-spacing: -.035em !important; font-weight: 500 !important; }
+.x-no { font-family: var(--font-serif); font-weight: 400; letter-spacing: -.02em; opacity: .45; }
+.ac .an { font-weight: 600 !important; font-size: 1.06rem; letter-spacing: -.005em !important; }
+.x-tx h3 { font-weight: 600 !important; }
+.ws h1, .ws h2 { font-family: var(--font-serif); font-weight: 500; letter-spacing: -.015em; }
+.ws h3 { font-family: var(--font-sans); font-weight: 600; letter-spacing: 0; }
+
+/* ---------- small uppercase eyebrows become quiet sentence-case labels ---------- */
+.ak, .ws-eye, .x-kick, .x-eye, .x-lenses > span, .x-type, .x-bd span, .x-tag, .tsb, .td-k, .rv-cap,
+.reads .lbl, .card2 .grp2 small, .dt .tr b, .cbar .cl, .x-pvs dt, .x-prac dt, .x-from b, .geo,
+.ticket__label, .proposal__trigger, .diff__side small, .ws-why {
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+}
+.ak { font-size: .78rem; font-weight: 600; }
+.ak:empty { display: none; }
+/* eyebrows that repeat what the heading already says */
+.ws-rh .ws-eye, .ws-dhi .ws-eye, .brief .eyebrow, .rv-eye, .hero .cue, .x-eye { display: none !important; }
+
+/* ---------- itinerary cards: one restrained treatment, status says the rest ---------- */
+.ac { border: 1px solid var(--border-subtle) !important; border-radius: 10px; box-shadow: none; }
+.ac:hover { border-color: var(--border-control) !important; box-shadow: none; }
+.tb.wa.is-sel .ac { border-color: var(--c-evergreen) !important; box-shadow: 0 0 0 1px var(--c-evergreen); }
+.cm-reserved .ac, .cm-booked .ac, .cm-must .ac, .cm-kept .ac, .cm-flexible .ac {
+  background: var(--surface-app) !important; color: var(--text-primary) !important;
+}
+.cm-reserved .ak, .cm-booked .ak, .cm-must .ak, .cm-kept .ak { color: var(--c-evergreen) !important; }
+.cm-reserved .am { color: var(--text-secondary) !important; }
+.cm-reserved.is-sel .ac { box-shadow: 0 0 0 1px var(--c-evergreen); }
+.ab { padding: 14px 16px; }
+.sq { box-shadow: none; border: 1px solid var(--border-subtle); }
+.ws-key { display: none; }
+.oa.cm-reserved, .oa.cm-must, .oa.cm-booked { background: var(--surface-app); color: var(--text-primary); border: 1px solid var(--c-evergreen); }
+.activity[data-protected='true'] { border-left: 1px solid var(--border-subtle) !important; padding-left: var(--space-4, 16px); }
+
+/* ---------- other accent stripes ---------- */
+.x-ins li, .x-is { border-left: 0 !important; border-top: 1px solid var(--border-subtle); border-radius: 0 !important; background: none !important; padding-inline: 0 !important; }
+.mc-leg { border-left: 0 !important; padding-left: 0 !important; color: var(--text-secondary); }
+blockquote { border-left: 0 !important; padding-left: 0 !important; font-family: var(--font-serif); font-style: italic; }
+
+/* ---------- day header stats: plain text, not a row of pills ---------- */
+.ws-ds { gap: 0; font-size: .85rem; }
+.ws-ds li { background: none !important; padding: 0 !important; border-radius: 0; color: rgba(255,255,255,.9) !important; }
+.ws-ds li + li::before { content: '·'; margin: 0 8px; opacity: .6; }
+.ws-ds .wdn { font-weight: 600; }
+.ws-dsc { background: rgba(5,20,16,.4); }
+
+/* ---------- fewer pills ---------- */
+.x-type, .x-bd span, .x-tag, .tsb, .tb.trv .rt { border-radius: var(--chip-r) !important; }
+.x-type { background: rgba(255,255,255,.92); color: var(--c-evergreen); font-weight: 600; }
+.tb.trv .rt { background: none !important; padding-inline: 0 !important; color: var(--text-secondary); }
+
+/* ---------- open composition ---------- */
+.ws-panel { border-color: transparent; background: var(--surface-app); }
+.ws-is, .ws-gl { background: none !important; border-top: 1px solid var(--border-subtle); border-radius: 0 !important; padding-inline: 0 !important; }
+.dt { box-shadow: none; }
+.fb { border-width: 1px; }
+.ws-dn .btn, .ws-dn a { font-weight: 600; }
+
+/* ---------- one corner family: chips and toggles are soft rectangles, not pills ---------- */
+.ws-facts li, .wsb, .wchg, .wp-chip, .wp-ex button, .reads .pill, .card2 .opt, .brief .opt, .seg, .dt .chips span, .dt .chips button,
+.mv, .cx .of input, .vtog, .vtog button, .ai-toggle, .x-seg, .x-seg button, .x-chip, .x-drv li, .x-lv button, .cp, .act, .chip, .pk {
+  border-radius: 8px !important;
+}
+.wp-ex button, .reads .pill, .brief .opt, .card2 .opt { border-color: var(--border-subtle); }
+.wp-ex button:hover, .brief .opt:hover, .card2 .opt:hover { border-color: var(--c-evergreen); }
+
+/* SIMPLER ITINERARY: days and one "just ask" box; settings open from one button; extra stats hidden */
+.ws[data-left=rail]{--wl:132px}
+.ws[data-left=rail] .ws-rail ul{display:none}
+.ws[data-left=rail] .ws-rb{width:auto;height:44px;padding:0 16px;gap:8px;display:inline-flex;align-items:center;border-radius:12px;white-space:nowrap}
+.ws[data-left=rail] .ws-rb::after{content:'Settings';font-weight:600;font-size:.95rem}
+.ws[data-right=glance]{--wr:392px}
+.ws[data-right=glance] :is(.ws-gl,.ws-bud:not(.has),.ws-fit,.ws-is.s-info,.ws-is.s-warn,.wp-ver,.ws-prov,.ws-rh.calm),.ws-key{display:none!important}
+.wp-ai{font-size:.88rem;color:var(--text-secondary);margin:12px 0 0}.wp-ai.on{color:var(--c-evergreen,#103C35);font-weight:600}
+@media(max-width:1080px){.ws[data-left=rail]{--wl:0px}}

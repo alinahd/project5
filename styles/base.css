@@ -1,0 +1,43 @@
+/* BASE · reset, typography roles, focus, utilities. Uses tokens only. */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--surface-canvas); color: var(--text-primary);
+  font-family: var(--font-ui); font-size: var(--fs-body); line-height: var(--lh-body);
+  font-feature-settings: var(--font-numeric-features); -webkit-font-smoothing: antialiased;
+}
+img, svg, video { display: block; max-width: 100%; }
+h1, h2, h3, h4, p, figure, ul, ol, dl, dd { margin: 0; }
+ul[role='list'], ol[role='list'] { list-style: none; padding: 0; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+a { color: inherit; text-underline-offset: .18em; }
+
+/* Focus: one rule for everything interactive. Ring colour flips by theme (green fails 3:1 on light). */
+:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 2px; border-radius: var(--radius-sm); }
+:focus:not(:focus-visible) { outline: none; }
+
+.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ── Type roles. Serif = expressive (discovery). Sans = functional (planning). ── */
+.t-hero      { font-family: var(--font-serif); font-weight: var(--fw-display, var(--fw-regular)); font-size: var(--fs-hero); line-height: var(--lh-hero); letter-spacing: var(--ls-hero); text-wrap: balance; }
+.t-dest-hero { font-family: var(--font-serif); font-weight: var(--fw-display, var(--fw-regular)); font-size: var(--fs-dest-hero); line-height: var(--lh-display); letter-spacing: var(--ls-display); text-wrap: balance; }
+.t-h1        { font-family: var(--font-heading); font-weight: var(--fw-display, var(--fw-regular)); font-size: var(--fs-h1); line-height: var(--lh-h1); letter-spacing: var(--ls-h1); text-wrap: balance; }
+.t-h2        { font-family: var(--font-heading); font-weight: var(--fw-display, var(--fw-regular)); font-size: var(--fs-h2); line-height: var(--lh-h2); letter-spacing: var(--ls-h2); text-wrap: balance; }
+.t-dest-name { font-family: var(--font-serif); font-weight: var(--fw-display, var(--fw-regular)); font-size: var(--fs-dest-name); line-height: var(--lh-name); letter-spacing: var(--ls-h2); }
+.t-h3        { font-family: var(--font-ui); font-weight: var(--fw-semibold); font-size: var(--fs-h3); line-height: var(--lh-h3); letter-spacing: var(--ls-h3); }
+.t-body      { font-size: var(--fs-body); line-height: var(--lh-body); }
+.t-control   { font-size: var(--fs-control); line-height: var(--lh-control); font-weight: var(--fw-medium); }
+.t-meta      { font-size: var(--fs-meta); line-height: var(--lh-meta); letter-spacing: var(--ls-meta); color: var(--text-secondary); }
+.t-eyebrow   { font-size: var(--fs-meta); line-height: var(--lh-meta); font-weight: var(--fw-semibold); letter-spacing: var(--ls-caps); text-transform: uppercase; }
+.t-italic    { font-family: var(--font-serif); font-style: italic; }   /* Instrument Serif italic is the only emphasis in display type */
+.t-num       { font-variant-numeric: tabular-nums; }
+.t-secondary { color: var(--text-secondary); }
+
+/* Planning mode: Instrument Serif never appears in headings (see tokens [data-mode]). */
+[data-mode='planning'] .t-h1, [data-mode='planning'] .t-h2 { font-weight: var(--fw-semibold); letter-spacing: -.02em; }
+
+/* Icons: outline, 1.5 stroke, round joins. Use <svg class="icon"><use href="…sprite.svg#i-name"/></svg> */
+.icon { width: var(--icon-size); height: var(--icon-size); flex: none; fill: none; stroke: currentColor; stroke-width: var(--icon-stroke); stroke-linecap: round; stroke-linejoin: round; }
+.icon--sm { width: 18px; height: 18px; }
+.icon--lg { width: 32px; height: 32px; }

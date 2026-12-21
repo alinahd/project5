@@ -1,0 +1,26 @@
+/* VARIANT · SERIF HEADINGS for Open Water
+   Source Serif 4 becomes the heading voice everywhere (discovery AND planning), not only in discovery.
+   Sans stays for controls, labels, times, prices and metadata so the working interface keeps its precision.
+   Activate with <html data-direction="open-water" data-headings="serif">. Remove the attribute to return to
+   the original Open Water (serif in discovery, Inter headings in planning). */
+[data-direction='open-water'][data-headings='serif'],
+[data-direction='open-water'][data-headings='serif'] [data-mode='planning'] {
+  --font-heading: var(--font-serif);
+  --font-display: var(--font-serif);
+}
+/* planning headings: undo the sans-specific weight/tracking so the serif sets like discovery */
+[data-direction='open-water'][data-headings='serif'] [data-mode='planning'] .t-h1,
+[data-direction='open-water'][data-headings='serif'] [data-mode='planning'] .t-h2 {
+  font-weight: var(--fw-display); letter-spacing: var(--ls-h1);
+}
+/* component headings: card titles, proposal titles, budget and panel headings */
+[data-direction='open-water'][data-headings='serif'] .t-h3,
+[data-direction='open-water'][data-headings='serif'] .activity__title,
+[data-direction='open-water'][data-headings='serif'] .proposal h4 {
+  font-family: var(--font-serif); font-weight: 600; font-size: calc(var(--fs-h3) * 1.12); letter-spacing: -.005em;
+}
+[data-direction='open-water'][data-headings='serif'] .activity__title { font-size: 1.0625rem; line-height: 1.25; }
+[data-direction='open-water'][data-headings='serif'] .impact__value,
+[data-direction='open-water'][data-headings='serif'] .budget__total { font-family: var(--font-serif); font-weight: 600; }
+[data-direction='open-water'][data-headings='serif'] .impact__value { font-size: 1.25rem; }
+[data-direction='open-water'][data-headings='serif'] .ticket__value { font-weight: 600; }   /* ticket data stays sans */

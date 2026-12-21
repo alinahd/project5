@@ -1,0 +1,88 @@
+/* DIRECTION · DAYLIGHT (proposed third option)
+   Closer to Tripadvisor's familiar feel: clean white, bold sans headlines, pill controls, circle rating bubbles,
+   big friendly photography, bright green. Still a rebrand: Evergreen depth, Seafoam agent surfaces, and Source Serif 4
+   kept only as an accent voice. No topographic drawing. Token overrides plus a handful of shape rules; no component edits.
+   Activate with <html data-direction="daylight">. */
+:root[data-direction='daylight'] {
+  --font-serif: 'Source Serif 4', 'Iowan Old Style', Georgia, serif;   /* accent only: italics and destination names */
+
+  --c-day-white:  #FFFFFF;
+  --c-day-panel:  #F4F7F5;   /* faint green-tinted grey */
+  --c-day-line:   #E1E8E3;
+  --c-ink-muted:  #4E5E57;
+  --c-sage-border:#76877E;
+
+  --surface-canvas: var(--c-day-white);
+  --surface-app:    var(--c-day-panel);
+  --surface-raised: var(--c-day-white);
+  --surface-sunken: color-mix(in srgb, var(--c-sage) 40%, var(--c-day-white));
+  --border-subtle:  var(--c-day-line);
+  --border-control: var(--c-sage-border);
+  --text-secondary: var(--c-ink-muted);
+  --text-link:      var(--c-evergreen);
+  --context-fg:     var(--c-slate);
+
+  /* Rounder, friendlier shapes (note: pills and 16px cards go beyond the brief's 8–12px) */
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --shadow-raised: 0 1px 2px rgb(24 29 26 / .06), 0 6px 16px rgb(24 29 26 / .06);
+
+  /* Headlines: bold sans, tight; serif stays as accent */
+  --fs-hero:      clamp(2.75rem, 1.7rem + 4.2vw, 4.75rem);
+  --fs-dest-hero: clamp(2.5rem, 1.6rem + 3.2vw, 4.25rem);
+  --fs-h1:        clamp(2rem, 1.5rem + 1.8vw, 3rem);
+  --fs-h2:        clamp(1.5rem, 1.25rem + 1vw, 2.125rem);
+  --fs-dest-name: clamp(1.375rem, 1.2rem + .5vw, 1.625rem);
+  --lh-hero: 1.02; --lh-display: 1.04; --lh-h1: 1.08; --lh-h2: 1.15;
+  --ls-hero: -.035em; --ls-display: -.03em; --ls-h1: -.028em; --ls-h2: -.02em;
+}
+:root[data-direction='daylight'][data-theme='dark'] { --text-link: var(--c-seafoam); --border-subtle: color-mix(in srgb, var(--c-sage) 18%, var(--c-teal)); --context-fg: var(--c-glacier); }
+
+/* Type: sans carries display; serif italic is the accent */
+[data-direction='daylight'] .t-hero, [data-direction='daylight'] .t-dest-hero,
+[data-direction='daylight'] .t-h1, [data-direction='daylight'] .t-h2 { font-family: var(--font-sans); font-weight: 700; }
+[data-direction='daylight'] .t-dest-name { font-family: var(--font-sans); font-weight: 700; letter-spacing: -.02em; }
+[data-direction='daylight'] .t-italic { font-family: var(--font-serif); font-weight: 500; letter-spacing: -.01em; }
+[data-direction='daylight'] .ticket__date { font-family: var(--font-sans); font-weight: 700; letter-spacing: -.03em; }
+
+/* Shapes: pill controls like the familiar product */
+[data-direction='daylight'] .btn, [data-direction='daylight'] .chip, [data-direction='daylight'] .input,
+[data-direction='daylight'] .badge, [data-direction='daylight'] .compat, [data-direction='daylight'] .intent,
+[data-direction='daylight'] .field .input { border-radius: 999px; }
+[data-direction='daylight'] .btn { font-weight: 600; }
+[data-direction='daylight'] .input { padding-inline: var(--space-5); }
+[data-direction='daylight'] .btn--primary { background: var(--c-green); }
+[data-direction='daylight'] .intent--hero { height: 72px; padding-left: var(--space-6); }
+
+/* Rating-bubble motif: compatibility shown as five circles, the recognisable Tripadvisor cue, re-drawn */
+[data-direction='daylight'] .compat__bar { width: 52px; height: 10px; background: none; border-radius: 0; overflow: visible; }
+[data-direction='daylight'] .compat__bar::before, [data-direction='daylight'] .compat__bar::after { content: ''; position: absolute; inset: 0 auto 0 0; height: 10px; background-size: 10.4px 10px; background-repeat: repeat-x; border-radius: 0; }
+[data-direction='daylight'] .compat__bar::before { width: 100%; background-image: none;background-color:rgba(5,20,16,.4); }
+[data-direction='daylight'] .compat__bar::after  { width: var(--v, 80%); overflow: hidden; background-image: none;background-color:rgba(5,20,16,.4); }
+
+/* No topographic drawing: flat fields instead */
+[data-direction='daylight'] .contour::before { display: none; }
+[data-direction='daylight'] .contour--on-dark { background: var(--c-evergreen); }
+[data-direction='daylight'] .ds-hero { background: var(--c-green); color: var(--c-teal); }
+[data-direction='daylight'] .ds-hero .t-eyebrow { color: var(--c-evergreen) !important; }
+[data-direction='daylight'] .ds-hero__lede { color: var(--c-teal); }
+[data-direction='daylight'] .ds-hero .badge { background: var(--c-evergreen) !important; color: var(--c-ivory) !important; }
+[data-direction='daylight'] .ds-hero .badge.badge--agent { background: var(--c-seafoam) !important; color: var(--c-evergreen) !important; }
+[data-direction='daylight'] .ds-sec:nth-of-type(even) { background: var(--c-day-panel); }
+[data-direction='daylight'][data-theme='dark'] .ds-sec:nth-of-type(even) { background: var(--surface-app); }
+[data-direction='daylight'] footer.contour { background: var(--c-evergreen); }
+[data-direction='daylight'] .nav__link[aria-current='page']::after { height: 3px; border-radius: 2px; }
+[data-direction='daylight'] .dest__tradeoff { font-weight: 600; }
+[data-direction='daylight'] .ticket__stub { background: var(--c-seafoam); border-left-color: var(--c-evergreen); }
+[data-direction='daylight'][data-theme='dark'] .ticket__stub { background: var(--surface-sunken); }
+
+/* Placeholder photography: brighter, sunlit, friendlier */
+[data-direction='daylight'] .ph { --bg: #1f5f6c; }
+[data-direction='daylight'] .ph--coast  { --bg: #2d8296; --glow: transparent; }
+[data-direction='daylight'] .ph--ridge  { --bg: #2f7d8d; --glow: transparent; }
+[data-direction='daylight'] .ph--street { --bg: #2b5f6b; --glow: transparent; }
+[data-direction='daylight'] .ph--food   { --bg: #1f5661; --glow: transparent; }
+[data-direction='daylight'] .ph--arch   { --bg: #2d7685; }
+[data-direction='daylight'] .ph--people { --bg: #2f6f7b; }
+/* bubble fix: clear the base bar's solid background so only the circles draw */
+[data-direction='daylight'] .compat__bar::before, [data-direction='daylight'] .compat__bar::after { background-color: transparent; }
